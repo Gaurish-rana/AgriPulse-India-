@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "714c5b3d9e44bb8062bc",
   "position": {
-    "x": 764.1924959216966,
-    "y": 702.52854812398039,
+    "x": 1102.7381098823585,
+    "y": 901.56521739130437,
     "z": 8000,
-    "height": 279.69004893964109,
-    "width": 709.13539967373572,
-    "tabOrder": 0
+    "height": 335.45646974048975,
+    "width": 830.34986719180483,
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "lineStackedColumnComboChart",
@@ -36,22 +36,17 @@
           "projections": [
             {
               "field": {
-                "Aggregation": {
+                "Measure": {
                   "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "fact_weather_trends"
-                        }
-                      },
-                      "Property": "national_avg_daily_rainfall"
+                    "SourceRef": {
+                      "Entity": "_Measures"
                     }
                   },
-                  "Function": 0
+                  "Property": "Seasonal Avg Rainfall"
                 }
               },
-              "queryRef": "Sum(fact_weather_trends.national_avg_daily_rainfall)",
-              "nativeQueryRef": "national_avg_daily_rainfall"
+              "queryRef": "_Measures.Seasonal Average Rainfall",
+              "nativeQueryRef": "Seasonal Avg Rainfall"
             }
           ]
         },
@@ -59,22 +54,17 @@
           "projections": [
             {
               "field": {
-                "Aggregation": {
+                "Measure": {
                   "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "fact_weather_trends"
-                        }
-                      },
-                      "Property": "national_avg_temperature"
+                    "SourceRef": {
+                      "Entity": "_Measures"
                     }
                   },
-                  "Function": 0
+                  "Property": "Seasonal Avg Temperature"
                 }
               },
-              "queryRef": "Sum(fact_weather_trends.national_avg_temperature)",
-              "nativeQueryRef": "national_avg_temperature"
+              "queryRef": "_Measures.Seasonal Avg Temperature",
+              "nativeQueryRef": "Seasonal Avg Temperature"
             }
           ]
         }
@@ -83,18 +73,13 @@
         "sort": [
           {
             "field": {
-              "Aggregation": {
+              "Measure": {
                 "Expression": {
-                  "Column": {
-                    "Expression": {
-                      "SourceRef": {
-                        "Entity": "fact_weather_trends"
-                      }
-                    },
-                    "Property": "national_avg_daily_rainfall"
+                  "SourceRef": {
+                    "Entity": "_Measures"
                   }
                 },
-                "Function": 0
+                "Property": "Seasonal Avg Rainfall"
               }
             },
             "direction": "Descending"
@@ -102,6 +87,83 @@
         ],
         "isDefaultSort": true
       }
+    },
+    "objects": {
+      "categoryAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "titleText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Rainfall (mm)'"
+                }
+              }
+            },
+            "secTitleText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Temp (°C)'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dataPoint": [
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0078D4'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#D83B01'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "_Measures.Seasonal Avg Temperature"
+          }
+        }
+      ]
     },
     "visualContainerObjects": {
       "background": [
@@ -145,6 +207,27 @@
                   "Value": "true"
                 }
               }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "20D"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Monthly Climate Cycle: Rainfall (mm) & Temperature (°C)'"
+                }
+              }
             }
           }
         }
@@ -164,7 +247,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E0E6E2'"
+                      "Value": "'#1B4D3E'"
                     }
                   }
                 }
@@ -180,7 +263,7 @@
             "width": {
               "expr": {
                 "Literal": {
-                  "Value": "1D"
+                  "Value": "2D"
                 }
               }
             }

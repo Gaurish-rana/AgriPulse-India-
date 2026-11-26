@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "Header_Card",
   "position": {
-    "x": 365.57911908646,
+    "x": 217.04347826086956,
     "y": 0,
     "z": 0,
-    "height": 107.91190864600327,
-    "width": 1468.9233278955953,
-    "tabOrder": 2000
+    "height": 172.52173913043478,
+    "width": 2768.695652173913,
+    "tabOrder": 0
   },
   "visual": {
     "visualType": "textbox",
@@ -22,7 +22,8 @@
                     "value": "AgriPulse India — Agricultural Big Data Analytics Platform",
                     "textStyle": {
                       "fontWeight": "bold",
-                      "fontSize": "36pt",
+                      "fontFamily": "Georgia",
+                      "fontSize": "60pt",
                       "color": "#173f35"
                     }
                   }
@@ -34,7 +35,8 @@
                   {
                     "value": "Executive Overview: Market Wholesale Prices, Historical Crop Yields & NASA Satellite Meteorology",
                     "textStyle": {
-                      "fontSize": "18pt",
+                      "fontFamily": "Lucida Sans Unicode",
+                      "fontSize": "32pt",
                       "color": "#556b60"
                     }
                   }

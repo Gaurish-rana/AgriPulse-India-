@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "KPI_Crop_Prod",
   "position": {
-    "x": 887.52039151712893,
-    "y": 127.73246329526917,
+    "x": 1325.8473750442768,
+    "y": 224.80953818278135,
     "z": 4000,
-    "height": 187.19412724306687,
-    "width": 361.17455138662314,
-    "tabOrder": 6000
+    "height": 210.86219099328889,
+    "width": 530.75964833725436,
+    "tabOrder": 13000
   },
   "visual": {
     "visualType": "card",
@@ -68,7 +68,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "45D"
+                  "Value": "60D"
                 }
               }
             },
@@ -87,6 +87,13 @@
               "expr": {
                 "Literal": {
                   "Value": "1000000000D"
+                }
+              }
+            },
+            "labelPrecision": {
+              "expr": {
+                "Literal": {
+                  "Value": "2L"
                 }
               }
             },
@@ -169,7 +176,18 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "22D"
+                  "Value": "30D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#5A6B62'"
+                    }
+                  }
                 }
               }
             }
@@ -223,7 +241,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E0E6E2'"
+                      "Value": "'#173F35'"
                     }
                   }
                 }
@@ -239,7 +257,7 @@
             "width": {
               "expr": {
                 "Literal": {
-                  "Value": "1D"
+                  "Value": "2D"
                 }
               }
             }

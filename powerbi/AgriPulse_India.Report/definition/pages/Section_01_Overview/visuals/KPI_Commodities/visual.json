@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "KPI_Commodities",
   "position": {
-    "x": 313.52806733866163,
-    "y": 126.55486324208933,
+    "x": 458.64477718867204,
+    "y": 224.50150324464317,
     "z": 2000,
-    "height": 187.74104683195591,
-    "width": 270.7144761396961,
-    "tabOrder": 4000
+    "height": 211.47826086956522,
+    "width": 397.82515020528325,
+    "tabOrder": 15000
   },
   "visual": {
     "visualType": "card",
@@ -58,7 +58,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "45D"
+                  "Value": "60D"
                 }
               }
             },
@@ -67,7 +67,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#173F35'"
+                      "Value": "'#143C2E'"
                     }
                   }
                 }
@@ -149,6 +149,17 @@
                 }
               }
             },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#5A6B62'"
+                    }
+                  }
+                }
+              }
+            },
             "alignment": {
               "expr": {
                 "Literal": {
@@ -159,7 +170,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "22D"
+                  "Value": "30D"
                 }
               }
             }
@@ -213,7 +224,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E0E6E2'"
+                      "Value": "'#173F35'"
                     }
                   }
                 }
@@ -229,7 +240,7 @@
             "width": {
               "expr": {
                 "Literal": {
-                  "Value": "1D"
+                  "Value": "2D"
                 }
               }
             }

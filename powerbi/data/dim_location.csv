@@ -1,12 +1,12 @@
 location_key,state_name,district_name,market_name,location_type,latitude,longitude,region
-e8179045-530b-4578-9b80-de1877b7eb77,Andaman And Nicobar,North and Middle Andaman,Diglipur Vegetable Market (Subhashgram),MARKET,20.5937,78.9629,North-Eastern
+4fe84287-24f8-4426-8d65-9181bdc1a6de,Andaman And Nicobar,North and Middle Andaman,Diglipur Vegetable Market (Subhashgram),MARKET,20.5937,78.9629,North-Eastern
 4a82e673-50a3-402e-bbf0-0022972a01a7,Andaman and Nicobar Islands,Nicobars,All Markets,DISTRICT,11.7401,92.6586,North-Eastern
-a30eb015-aa05-44df-8f4b-27d8c6c82223,Andhra Pradesh,Alluri Sitharama Raju,Araku Valley APMC,MARKET,15.9129,79.74,Southern
+20a30b42-610e-412c-9a93-9f9e326e43a8,Andhra Pradesh,Alluri Sitharama Raju,Araku Valley APMC,MARKET,15.9129,79.74,Southern
 4182e030-b30f-4d0c-bc9b-206b8a9a238b,Arunachal Pradesh,Anjaw,All Markets,DISTRICT,28.218,94.7278,North-Eastern
-27369ac8-3cd8-47d3-bf0a-3aaf3ae7f505,Assam,Baksa,Balugaon APMC,DISTRICT,26.2006,92.9376,North-Eastern
+27369ac8-3cd8-47d3-bf0a-3aaf3ae7f505,Assam,Baksa,Fatakbazar APMC,DISTRICT,26.2006,92.9376,North-Eastern
 adca6bbb-241a-466e-94da-a384a7af32c0,Bihar,Araria,Arwal APMC,DISTRICT,25.0961,85.3131,Eastern
 57e80c98-1aa6-4d75-82c9-0df83e16fb31,Chandigarh,Chandigarh,Chandigarh (Grain/F&V) APMC,DISTRICT,30.7333,76.7794,Northern
-1ca97c7a-199b-4ee2-b473-eafd55d88c73,Chhattisgarh,Balod,Balodabazar APMC,DISTRICT,21.2787,81.8661,Central
+1ca97c7a-199b-4ee2-b473-eafd55d88c73,Chhattisgarh,Balod,Balod APMC,DISTRICT,21.2787,81.8661,Central
 affa35f7-2479-4a7c-adcf-d9259c57532b,Dadra and Nagar Haveli,Dadra And Nagar Haveli,All Markets,DISTRICT,20.1809,73.0169,North-Eastern
 ba3bf0a3-21db-4cd7-b545-777922eb3634,Goa,North Goa,Mapusa APMC,DISTRICT,15.2993,74.124,Western
 0d5b5e5f-cbe3-452a-8075-ccd2532cf6ee,Gujarat,Ahmadabad,Ahmedabad APMC,DISTRICT,22.2587,71.1924,Western
@@ -17,13 +17,13 @@ ba3bf0a3-21db-4cd7-b545-777922eb3634,Goa,North Goa,Mapusa APMC,DISTRICT,15.2993,
 f4bcf616-71f3-441a-a803-4787917ae50e,Karnataka,Bagalkot,Bagalkot APMC,DISTRICT,15.3173,75.7139,Southern
 1e21f0af-f0a0-4b4f-b636-0dfa00148640,Kerala,Alappuzha,Alappuzha Market,DISTRICT,10.8505,76.2711,Southern
 31c40f7a-771b-4f40-acce-f5bf5b784c4d,Madhya Pradesh,Agar Malwa,Agar(F&V) APMC,DISTRICT,22.9734,78.6569,Central
-11081da8-f6d5-41c9-b669-147f3fdfc80e,Maharashtra,Ahilyanagar,APMC Ahilyanagar,MARKET,19.7515,75.7139,Western
+b8b7af84-2e15-4fb8-8661-7fcfbc117ad9,Maharashtra,Ahilyanagar,APMC Ahilyanagar,MARKET,19.7515,75.7139,Western
 4189298f-4188-4067-bda0-de9242cf991b,Manipur,Bishnupur,Bishenpur APMC,DISTRICT,24.6637,93.9063,North-Eastern
 58af5b4c-1592-402c-88d7-b3c4897a48eb,Meghalaya,East Garo Hills,Mawiong Regulated Market APMC,DISTRICT,25.467,91.3662,North-Eastern
 379aba6e-9b63-4bc0-9642-1cbfcb95d7b0,Mizoram,Aizawl,All Markets,DISTRICT,23.1645,92.9376,North-Eastern
 7aa0e81e-8301-4427-94c8-4456850f5c20,Nagaland,Dimapur,Dimapur APMC,DISTRICT,26.1584,94.5624,North-Eastern
-4b16f405-20eb-4385-8299-162d4e23509d,Nct Of Delhi,Delhi,APMC Azadpur,MARKET,28.7041,77.1025,North-Eastern
-4b6eaf3a-54d4-46d7-bc41-01795d927323,Odisha,Angul,Angul APMC,MARKET,20.9517,85.0985,Eastern
+d00392e3-cb52-4a8a-a08e-55c7c4e00a22,Nct Of Delhi,Delhi,APMC Azadpur,MARKET,28.7041,77.1025,North-Eastern
+e09ccdbc-934e-421c-9287-0f814b138653,Odisha,Angul,Angul APMC,MARKET,20.9517,85.0985,Eastern
 5d846d2e-c09d-48bf-94c8-fd9d09f4bdcc,Puducherry,Karaikal,Thattanchavady APMC,DISTRICT,11.9416,79.8083,Southern
 9e27cca2-7424-45c0-96b4-5a4d1a9017f2,Punjab,Amritsar,Amritsar(Amritsar Mewa Mandi) APMC,DISTRICT,31.1471,75.3412,Northern
 3b17dc4d-bf3d-4343-bb2b-a1d110a243e0,Rajasthan,Ajmer,Ajmer(F&V) APMC,DISTRICT,27.0238,74.2179,Western
@@ -33,4 +33,4 @@ f4bcf616-71f3-441a-a803-4787917ae50e,Karnataka,Bagalkot,Bagalkot APMC,DISTRICT,1
 64d97102-46bd-4fc4-a1a4-e24ff1ce9c2b,Tripura,Dhalai,Chowmanu APMC,DISTRICT,23.9408,91.9882,North-Eastern
 f59530b3-bc3b-46ef-ae39-4dbf012cdd94,Uttar Pradesh,Agra,Achnera APMC,DISTRICT,26.8467,80.9462,Northern
 b8188bfb-368f-446a-84d5-deb7dcab55e1,Uttarakhand,Almora,Chamoli APMC,DISTRICT,30.0668,79.0193,Northern
-300a87af-6385-46eb-9b00-4053042c1ffc,West Bengal,24 Paraganas North,Bankura Sadar APMC,DISTRICT,22.9868,87.855,Eastern
+300a87af-6385-46eb-9b00-4053042c1ffc,West Bengal,24 Paraganas North,Alipurduar APMC,DISTRICT,22.9868,87.855,Eastern

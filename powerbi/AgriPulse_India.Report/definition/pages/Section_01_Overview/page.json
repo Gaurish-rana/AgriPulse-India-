@@ -3,8 +3,8 @@
   "name": "Section_01_Overview",
   "displayName": "01 - Agriculture Overview",
   "displayOption": "FitToPage",
-  "height": 1350,
-  "width": 2200,
+  "height": 1700,
+  "width": 3200,
   "objects": {
     "outspacePane": [
       {
@@ -13,6 +13,17 @@
             "expr": {
               "Literal": {
                 "Value": "194L"
+              }
+            }
+          },
+          "borderColor": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#143C2E'"
+                  }
+                }
               }
             }
           }
@@ -27,7 +38,7 @@
               "color": {
                 "expr": {
                   "Literal": {
-                    "Value": "'#F3FAF3'"
+                    "Value": "'#F5FFF5'"
                   }
                 }
               }
@@ -37,6 +48,37 @@
             "expr": {
               "Literal": {
                 "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "displayArea": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Middle'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "ThemeDataColor": {
+                    "ColorId": 0,
+                    "Percent": 0
+                  }
+                }
               }
             }
           }

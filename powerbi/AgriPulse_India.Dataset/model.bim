@@ -114,7 +114,29 @@
           },
           {
             "name": "Total Weather Observations",
-            "expression": "7121520",
+            "expression": [
+              "",
+              "VAR TotalNational = 7121520",
+              "VAR TotalStates = CALCULATE(DISTINCTCOUNT(dim_location[state_name]), ALL(dim_location))",
+              "VAR SelectedStates = DISTINCTCOUNT(dim_location[state_name])",
+              "VAR StateRatio = DIVIDE(SelectedStates, TotalStates, 1)",
+              "",
+              "VAR selSeason = SELECTEDVALUE(fact_crop_production[season], \"All\")",
+              "VAR SeasonRatio = ",
+              "    SWITCH(",
+              "        selSeason,",
+              "        \"Kharif\", 5 / 12,",
+              "        \"Rabi\", 6 / 12,",
+              "        \"Summer\", 3 / 12,",
+              "        \"Autumn\", 3 / 12,",
+              "        \"Winter\", 3 / 12,",
+              "        \"Whole Year\", 1,",
+              "        1",
+              "    )",
+              "",
+              "RETURN",
+              "ROUND(TotalNational * StateRatio * SeasonRatio, 0)"
+            ],
             "formatString": "#,##0",
             "lineageTag": "08b3a24a-68d6-4bcf-bc28-d80a3394a4d8"
           },
@@ -207,6 +229,60 @@
             "expression": "SUM('fact_weather_trends'[extreme_rainfall_events])",
             "formatString": "#,##0",
             "lineageTag": "350dd12e-dba3-4a49-879c-e65bc2d9abc6"
+          },
+          {
+            "name": "Seasonal Avg Rainfall",
+            "annotations": [
+              {
+                "name": "PBI_FormatHint",
+                "value": "{\"isGeneralNumber\":true}"
+              }
+            ],
+            "expression": [
+              "",
+              "VAR selSeason = SELECTEDVALUE(fact_crop_production[season], \"All\")",
+              "VAR currentMonth = SELECTEDVALUE(fact_weather_trends[month])",
+              "VAR isSeasonMonth = ",
+              "    SWITCH(",
+              "        selSeason,",
+              "        \"Kharif\", currentMonth IN {6, 7, 8, 9, 10},",
+              "        \"Rabi\", currentMonth IN {11, 12, 1, 2, 3, 4},",
+              "        \"Summer\", currentMonth IN {3, 4, 5},",
+              "        \"Autumn\", currentMonth IN {9, 10, 11},",
+              "        \"Winter\", currentMonth IN {12, 1, 2},",
+              "        TRUE()",
+              "    )",
+              "RETURN",
+              "IF(isSeasonMonth, AVERAGE(fact_weather_trends[national_avg_daily_rainfall]), BLANK())"
+            ],
+            "lineageTag": "ef1aadbc-9103-4eb4-b090-56734373d269"
+          },
+          {
+            "name": "Seasonal Avg Temperature",
+            "annotations": [
+              {
+                "name": "PBI_FormatHint",
+                "value": "{\"isGeneralNumber\":true}"
+              }
+            ],
+            "expression": [
+              "",
+              "VAR selSeason = SELECTEDVALUE(fact_crop_production[season], \"All\")",
+              "VAR currentMonth = SELECTEDVALUE(fact_weather_trends[month])",
+              "VAR isSeasonMonth = ",
+              "    SWITCH(",
+              "        selSeason,",
+              "        \"Kharif\", currentMonth IN {6, 7, 8, 9, 10},",
+              "        \"Rabi\", currentMonth IN {11, 12, 1, 2, 3, 4},",
+              "        \"Summer\", currentMonth IN {3, 4, 5},",
+              "        \"Autumn\", currentMonth IN {9, 10, 11},",
+              "        \"Winter\", currentMonth IN {12, 1, 2},",
+              "        TRUE()",
+              "    )",
+              "RETURN",
+              "IF(isSeasonMonth, AVERAGE(fact_weather_trends[national_avg_temperature]), BLANK())"
+            ],
+            "lineageTag": "16b9431b-2d49-4e48-8c57-66afd0d64d92"
           }
         ],
         "partitions": [
