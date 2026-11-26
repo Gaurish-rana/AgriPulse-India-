@@ -1,0 +1,14 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "Chart_Extreme_Weather_Events",
+  "position": {
+    "x": 20,
+    "y": 465,
+    "z": 8000,
+    "height": 230,
+    "width": 1240
+  },
+  "visual": {
+    "visualType": "columnChart"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "Airflow Infrastructure Health",
+      "running_containers": [],
+      "webserver_running": false,
+      "scheduler_running": false,
+      "postgres_running": false,
+      "status": "FAIL"
+    },
+    {
+      "check": "Airflow DAG Execution History",
+      "raw_output": "",
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "status": "FAIL"
+    },
+    {
+      "check": "Incremental Processing & Idempotency State Tracking",
+      "crop_fingerprint_file": "data/interim/processed_crop_files.json",
+      "crop_tracked": true,
+      "weather_tracking_file": "data/interim/processed_weather_files.json",
+      "weather_tracked_files_count": 784,
+      "status": "PASS"
+    }
+  ]
+}

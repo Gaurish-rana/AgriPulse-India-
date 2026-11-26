@@ -1,6 +1,6 @@
 {
   "pipeline": "mandi_price_pipeline",
-  "executed_at_utc": "2026-11-17T16:18:52.263023+00:00",
+  "executed_at_utc": "2026-11-25T13:53:12.338435+00:00",
   "api_reachability": {
     "reachable": false,
     "status_code": 400
@@ -9,13 +9,13 @@
     "published_count": 0,
     "delivery_success": 0,
     "delivery_errors": 0,
-    "total_seen_keys": 0
+    "total_seen_keys": 1000
   },
   "clickhouse_warehouse_status": {
-    "total_clean_records": 12727,
-    "latest_arrival_date": "2026-11-16",
-    "distinct_states": 25,
-    "distinct_commodities": 253
+    "total_clean_records": 26921,
+    "latest_arrival_date": "2026-11-23",
+    "distinct_states": 27,
+    "distinct_commodities": 275
   },
   "status": "SUCCESS"
 }

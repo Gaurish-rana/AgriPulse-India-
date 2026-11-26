@@ -1,6 +1,6 @@
 {
   "pipeline": "clickhouse_quality_pipeline",
-  "executed_at_utc": "2026-11-17T16:19:09.352461+00:00",
+  "executed_at_utc": "2026-11-25T13:53:47.799859+00:00",
   "database_structure": {
     "databases": [
       "agripulse_raw",
@@ -35,14 +35,14 @@
   },
   "row_count_validation": {
     "clean_counts": {
-      "mandi": 12727,
+      "mandi": 26921,
       "crop": 246091,
       "weather": 7121520
     },
     "fact_counts": {
-      "fact_mandi_prices": 38180,
-      "fact_crop_production": 738273,
-      "fact_weather": 21364560
+      "fact_mandi_prices": 53842,
+      "fact_crop_production": 492182,
+      "fact_weather": 14243040
     },
     "all_benchmarks_satisfied": true
   },
@@ -54,8 +54,8 @@
     "max_negative_temp_observed": -0.01,
     "dimensions": {
       "dim_date": 14975,
-      "dim_location": 2443,
-      "dim_commodity": 2051
+      "dim_location": 5546,
+      "dim_commodity": 4496
     }
   },
   "status": "HEALTHY"

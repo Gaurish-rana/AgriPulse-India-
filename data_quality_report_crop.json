@@ -1,6 +1,6 @@
 {
   "dataset_name": "crop_production",
-  "report_generated_at": "2026-11-17T02:06:34.388025",
+  "report_generated_at": "2026-11-23T15:18:20.276351",
   "summary": {
     "rows_raw_input": 246091,
     "rows_processed_output": 246091,
@@ -71,7 +71,7 @@
   "before_quality_profile": {
     "dataset_name": "crop_production",
     "stage": "raw",
-    "timestamp": "2026-11-17T02:06:32.246327",
+    "timestamp": "2026-11-23T15:18:17.997655",
     "total_rows": 246091,
     "total_columns": 7,
     "column_names": [
@@ -209,7 +209,7 @@
   "after_quality_profile": {
     "dataset_name": "crop_production",
     "stage": "processed_clean",
-    "timestamp": "2026-11-17T02:06:34.387020",
+    "timestamp": "2026-11-23T15:18:20.276351",
     "total_rows": 246091,
     "total_columns": 15,
     "column_names": [

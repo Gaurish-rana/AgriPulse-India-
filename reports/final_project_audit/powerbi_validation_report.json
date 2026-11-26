@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "PBIP Project & TMSL Model Metadata",
+      "pbip_exists": true,
+      "model_bim_exists": true,
+      "status": "PASS"
+    },
+    {
+      "check": "Data Model Tables and Star Schema Relationships",
+      "tables": [
+        "_Measures",
+        "dim_date",
+        "dim_location",
+        "dim_commodity",
+        "fact_mandi_prices",
+        "fact_crop_production",
+        "fact_weather_trends",
+        "DateTableTemplate_97fa01d9-a7c5-4f3c-95d4-7bdf13c8f440",
+        "LocalDateTable_343d5a4a-a8b9-4b36-bb58-f93a42fca36a",
+        "LocalDateTable_9c285619-d2e9-406a-9c01-75b6b88fd7ba"
+      ],
+      "relationship_count": 6,
+      "measures_defined_count": 21,
+      "measures_sample": [
+        "Total Mandi Records",
+        "Total Commodities Traded",
+        "Total States Covered",
+        "Total Field Crop Production (Tonnes)",
+        "Total Coconut Production (Nuts)",
+        "Total Weather Observations",
+        "Average Mandi Price (INR/Quintal)",
+        "Minimum Price Recorded",
+        "Maximum Price Recorded",
+        "Average Price Spread"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "Dashboard Multi-Page PBIR Structure",
+      "pages_found": [
+        "Section_01_Overview",
+        "Section_02_Mandi",
+        "Section_03_Crop",
+        "Section_04_Weather"
+      ],
+      "expected_pages": [
+        "Section_01_Overview",
+        "Section_02_Mandi",
+        "Section_03_Crop",
+        "Section_04_Weather"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "ClickHouse SQL Ground Truth for Power BI KPI Cards",
+      "metrics": {
+        "Total Mandi Records": 12727,
+        "Total Commodities Traded": 253,
+        "Total States Covered": 33,
+        "Total Field Crop Production (Tonnes)": 11194487551.099998,
+        "Total Coconut Production (Nuts)": 129981629216.29001,
+        "Total Weather Observations": 7121520,
+        "Average Mandi Price (INR/Quintal)": 5265.733314517718,
+        "National Mean Temperature (C)": 20.06746987951807
+      },
+      "status": "PASS"
+    }
+  ]
+}

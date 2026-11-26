@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "route": "Mandi Live Route",
+      "source": "Government data.gov.in API",
+      "ingestion": "Apache Kafka (mandi-prices-raw, mandi-prices-clean, mandi-prices-invalid)",
+      "processing": "Spark Structured Streaming validation + dead-letter routing",
+      "warehouse_sink": "ClickHouse Native Kafka Engine (agripulse_clean.kafka_mandi_prices_queue -> mv_kafka_mandi_prices)",
+      "verified_in_clickhouse": true,
+      "evidence": "12,726 historical records + verified KAFKA_STREAM source_channel record in clean_mandi_prices",
+      "status": "PASS"
+    },
+    {
+      "route": "Crop Production Batch Route",
+      "source": "Ministry of Agriculture & Farmers Welfare (DES Census)",
+      "ingestion": "Airflow crop_production_pipeline",
+      "cleaning": "PyArrow & Pandas (unit segregation, missing preservation)",
+      "warehouse_sink": "ClickHouse agripulse_clean.clean_crop_production (246,091 rows) & agripulse_mart.fact_crop_production",
+      "idempotency": "Tracked in data/interim/processed_crop_files.json",
+      "status": "PASS"
+    },
+    {
+      "route": "NASA POWER Weather Batch Route",
+      "source": "NASA Langley POWER REST API (3,456 spatial coordinate grid points)",
+      "ingestion": "Airflow weather_pipeline",
+      "cleaning": "PyArrow spatial-temporal deduplication (7.12M observations, sub-zero -34.62C preserved)",
+      "warehouse_sink": "ClickHouse agripulse_clean.clean_weather & agripulse_mart.view_weather_regional_trends",
+      "idempotency": "Tracked in data/interim/processed_weather_files.json (784 files)",
+      "status": "PASS"
+    },
+    {
+      "route": "Power BI Presentation Route",
+      "staging_pipeline": "powerbi/powerbi_clickhouse_loader.py (extracts conformed star schema from ClickHouse)",
+      "report_format": "AgriPulse_India.pbip (PBIR multi-page project)",
+      "vertipaq_model": "6 conformed tables, 21 DAX measures, 4 active relationships",
+      "verified_pages": 4,
+      "user_ui_evidence": "User opened all 4 pages in Power BI Desktop with active KPI cards, charts, and matrices",
+      "status": "PASS"
+    }
+  ]
+}

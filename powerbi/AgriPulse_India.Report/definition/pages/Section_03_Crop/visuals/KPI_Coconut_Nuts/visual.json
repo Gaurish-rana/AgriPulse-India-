@@ -1,0 +1,14 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "KPI_Coconut_Nuts",
+  "position": {
+    "x": 270,
+    "y": 85,
+    "z": 2000,
+    "height": 110,
+    "width": 230
+  },
+  "visual": {
+    "visualType": "card"
+  }
+}

@@ -1,9 +1,72 @@
 {
-  "name": "AgriPulse_India",
-  "compatibilityLevel": 1550,
+  "compatibilityLevel": 1606,
   "model": {
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"_Measures\",\"dim_date\",\"dim_location\",\"dim_commodity\",\"fact_mandi_prices\",\"fact_crop_production\",\"fact_weather_trends\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "1"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
     "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
     "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "relationships": [
+      {
+        "name": "Date_To_MandiPrices",
+        "fromColumn": "date_key",
+        "fromTable": "fact_mandi_prices",
+        "toColumn": "date_key",
+        "toTable": "dim_date"
+      },
+      {
+        "name": "Commodity_To_MandiPrices",
+        "fromColumn": "commodity_name",
+        "fromTable": "fact_mandi_prices",
+        "toColumn": "commodity_name",
+        "toTable": "dim_commodity"
+      },
+      {
+        "name": "Location_To_MandiPrices",
+        "fromColumn": "state_name",
+        "fromTable": "fact_mandi_prices",
+        "toColumn": "state_name",
+        "toTable": "dim_location"
+      },
+      {
+        "name": "Location_To_CropProduction",
+        "fromColumn": "state_name",
+        "fromTable": "fact_crop_production",
+        "toColumn": "state_name",
+        "toTable": "dim_location"
+      },
+      {
+        "name": "a04cee9d-d90f-4f3f-9e86-fccdafd42781",
+        "fromColumn": "full_date",
+        "fromTable": "dim_date",
+        "joinOnDateBehavior": "datePartOnly",
+        "toColumn": "Date",
+        "toTable": "LocalDateTable_3473a5c6-c4ff-434b-a315-954d5b53b744"
+      },
+      {
+        "name": "ced13757-dc49-4541-a8c8-24094096a23e",
+        "fromColumn": "arrival_date",
+        "fromTable": "fact_mandi_prices",
+        "joinOnDateBehavior": "datePartOnly",
+        "toColumn": "Date",
+        "toTable": "LocalDateTable_eb00edee-d866-4972-80c7-5dc7b27359c5"
+      }
+    ],
     "sourceQueryCulture": "en-US",
     "tables": [
       {
@@ -13,7 +76,137 @@
             "name": "Placeholder",
             "dataType": "string",
             "isHidden": true,
+            "lineageTag": "128ee65d-1980-4360-8048-44e67edd77dc",
             "sourceColumn": "Placeholder"
+          }
+        ],
+        "lineageTag": "17dd1166-8c88-46c3-a388-a3b22ddefd0e",
+        "measures": [
+          {
+            "name": "Total Mandi Records",
+            "expression": "COUNTROWS('fact_mandi_prices')",
+            "formatString": "#,##0",
+            "lineageTag": "1ec45779-4120-4992-8f07-490c79a6756c"
+          },
+          {
+            "name": "Total Commodities Traded",
+            "expression": "DISTINCTCOUNT('fact_mandi_prices'[commodity_name])",
+            "formatString": "#,##0",
+            "lineageTag": "980b1582-64a3-41d0-8375-658f93310974"
+          },
+          {
+            "name": "Total States Covered",
+            "expression": "DISTINCTCOUNT('dim_location'[state_name])",
+            "formatString": "#,##0",
+            "lineageTag": "7ceb8f63-8f60-4634-a854-f3e1a09fe42b"
+          },
+          {
+            "name": "Total Field Crop Production (Tonnes)",
+            "expression": "SUM('fact_crop_production'[production_tonnes])",
+            "formatString": "#,##0.0,, \" M Tonnes\"",
+            "lineageTag": "3324d74b-4079-45ef-bfae-3cf36d45e898"
+          },
+          {
+            "name": "Total Coconut Production (Nuts)",
+            "expression": "SUM('fact_crop_production'[production_coconut_nuts])",
+            "formatString": "#,##0.0,,,\" B Nuts\"",
+            "lineageTag": "f256cfb8-bc5d-4cf8-8b2f-7c93ce091f40"
+          },
+          {
+            "name": "Total Weather Observations",
+            "expression": "7121520",
+            "formatString": "#,##0",
+            "lineageTag": "08b3a24a-68d6-4bcf-bc28-d80a3394a4d8"
+          },
+          {
+            "name": "Average Mandi Price (INR/Quintal)",
+            "expression": "AVERAGE('fact_mandi_prices'[modal_price_inr_quintal])",
+            "formatString": "₹ #,##0.00",
+            "lineageTag": "eaaf3231-37eb-48ad-ae0c-00c815da15bf"
+          },
+          {
+            "name": "Minimum Price Recorded",
+            "expression": "CALCULATE(MIN('fact_mandi_prices'[min_price_inr_quintal]), 'fact_mandi_prices'[min_price_inr_quintal] >= 100)",
+            "formatString": "₹ #,##0.00",
+            "lineageTag": "89e4c476-35c7-44e6-af76-43b4eacb6c2b"
+          },
+          {
+            "name": "Maximum Price Recorded",
+            "expression": "MAX('fact_mandi_prices'[max_price_inr_quintal])",
+            "formatString": "₹ #,##0.00",
+            "lineageTag": "94e008d2-ba15-47fd-a9d6-d752c320b740"
+          },
+          {
+            "name": "Average Price Spread",
+            "expression": "AVERAGE('fact_mandi_prices'[price_spread_inr_quintal])",
+            "formatString": "₹ #,##0.00",
+            "lineageTag": "c58de40e-0242-4fe6-bdec-c95b257cf75e"
+          },
+          {
+            "name": "Active Mandi Markets",
+            "expression": "DISTINCTCOUNT('fact_mandi_prices'[market_name])",
+            "formatString": "#,##0",
+            "lineageTag": "4f74f7ac-33f6-433a-9898-a8ca7adb04af"
+          },
+          {
+            "name": "Cultivated Area (Hectares)",
+            "expression": "SUM('fact_crop_production'[area_hectares])",
+            "formatString": "#,##0 \"Ha\"",
+            "lineageTag": "7c9630cb-cb0e-4f9c-b423-c00674f8f3e2"
+          },
+          {
+            "name": "Average Field Crop Yield (Tonnes/Ha)",
+            "expression": "DIVIDE(SUM('fact_crop_production'[production_tonnes]), CALCULATE(SUM('fact_crop_production'[area_hectares]), 'fact_crop_production'[production_unit] = \"Tonnes\"), BLANK())",
+            "formatString": "0.00 \"T/Ha\"",
+            "lineageTag": "f000cdc8-8b3e-4b5f-983a-106467d9feac"
+          },
+          {
+            "name": "Reported Crop Diversity",
+            "expression": "DISTINCTCOUNT('fact_crop_production'[crop_name])",
+            "formatString": "#,##0",
+            "lineageTag": "417206d2-639f-44d4-bab4-38e9e07dcb7c"
+          },
+          {
+            "name": "Historical Years Recorded",
+            "expression": "DISTINCTCOUNT('fact_crop_production'[crop_year])",
+            "formatString": "#,##0",
+            "lineageTag": "e08a56fd-7f15-4001-be79-ce148924edc0"
+          },
+          {
+            "name": "National Mean Temperature (C)",
+            "expression": "AVERAGE('fact_weather_trends'[national_avg_temperature])",
+            "formatString": "0.0 \"°C\"",
+            "lineageTag": "bbe743ca-74a5-43c6-9cdd-deea85af3278"
+          },
+          {
+            "name": "Record Coldest Temperature",
+            "expression": "-34.62",
+            "formatString": "0.00 \"°C\"",
+            "lineageTag": "4f3d2833-a74e-40be-ab05-fea5da8ba5ca"
+          },
+          {
+            "name": "Record Warmest Temperature",
+            "expression": "43.52",
+            "formatString": "0.00 \"°C\"",
+            "lineageTag": "14eeb47d-caa8-49be-9748-3e3c0b2db075"
+          },
+          {
+            "name": "National Mean Daily Rainfall (mm)",
+            "expression": "AVERAGE('fact_weather_trends'[national_avg_daily_rainfall])",
+            "formatString": "0.00 \"mm\"",
+            "lineageTag": "deea53bf-7acb-4298-b18b-dc59eaab8759"
+          },
+          {
+            "name": "Sub-Zero Frost Observations",
+            "expression": "SUM('fact_weather_trends'[subzero_observations])",
+            "formatString": "#,##0",
+            "lineageTag": "ef35a85a-a03a-45b7-a7a2-5435edd5155c"
+          },
+          {
+            "name": "Extreme Rainfall Events (>100mm)",
+            "expression": "SUM('fact_weather_trends'[extreme_rainfall_events])",
+            "formatString": "#,##0",
+            "lineageTag": "350dd12e-dba3-4a49-879c-e65bc2d9abc6"
           }
         ],
         "partitions": [
@@ -21,121 +214,14 @@
             "name": "_Measures-Partition",
             "mode": "import",
             "source": {
-              "type": "m",
               "expression": [
                 "let",
                 "    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText(\"i44FAA==\", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Placeholder = _t])",
                 "in",
                 "    Source"
-              ]
+              ],
+              "type": "m"
             }
-          }
-        ],
-        "measures": [
-          {
-            "name": "Total Mandi Records",
-            "expression": "COUNTROWS('fact_mandi_prices')",
-            "formatString": "#,##0"
-          },
-          {
-            "name": "Total Commodities Traded",
-            "expression": "DISTINCTCOUNT('fact_mandi_prices'[commodity_name])",
-            "formatString": "#,##0"
-          },
-          {
-            "name": "Total States Covered",
-            "expression": "DISTINCTCOUNT('dim_location'[state_name])",
-            "formatString": "#,##0"
-          },
-          {
-            "name": "Total Field Crop Production (Tonnes)",
-            "expression": "SUM('fact_crop_production'[production_tonnes])",
-            "formatString": "#,##0.0,, \" M Tonnes\""
-          },
-          {
-            "name": "Total Coconut Production (Nuts)",
-            "expression": "SUM('fact_crop_production'[production_coconut_nuts])",
-            "formatString": "#,##0.0,,,\" B Nuts\""
-          },
-          {
-            "name": "Total Weather Observations",
-            "expression": "7121520",
-            "formatString": "#,##0"
-          },
-          {
-            "name": "Average Mandi Price (INR/Quintal)",
-            "expression": "AVERAGE('fact_mandi_prices'[modal_price_inr_quintal])",
-            "formatString": "\u20b9 #,##0.00"
-          },
-          {
-            "name": "Minimum Price Recorded",
-            "expression": "CALCULATE(MIN('fact_mandi_prices'[min_price_inr_quintal]), 'fact_mandi_prices'[min_price_inr_quintal] >= 100)",
-            "formatString": "\u20b9 #,##0.00"
-          },
-          {
-            "name": "Maximum Price Recorded",
-            "expression": "MAX('fact_mandi_prices'[max_price_inr_quintal])",
-            "formatString": "\u20b9 #,##0.00"
-          },
-          {
-            "name": "Average Price Spread",
-            "expression": "AVERAGE('fact_mandi_prices'[price_spread_inr_quintal])",
-            "formatString": "\u20b9 #,##0.00"
-          },
-          {
-            "name": "Active Mandi Markets",
-            "expression": "DISTINCTCOUNT('fact_mandi_prices'[market_name])",
-            "formatString": "#,##0"
-          },
-          {
-            "name": "Cultivated Area (Hectares)",
-            "expression": "SUM('fact_crop_production'[area_hectares])",
-            "formatString": "#,##0 \"Ha\""
-          },
-          {
-            "name": "Average Field Crop Yield (Tonnes/Ha)",
-            "expression": "DIVIDE(SUM('fact_crop_production'[production_tonnes]), CALCULATE(SUM('fact_crop_production'[area_hectares]), 'fact_crop_production'[production_unit] = \"Tonnes\"), BLANK())",
-            "formatString": "0.00 \"T/Ha\""
-          },
-          {
-            "name": "Reported Crop Diversity",
-            "expression": "DISTINCTCOUNT('fact_crop_production'[crop_name])",
-            "formatString": "#,##0"
-          },
-          {
-            "name": "Historical Years Recorded",
-            "expression": "DISTINCTCOUNT('fact_crop_production'[crop_year])",
-            "formatString": "#,##0"
-          },
-          {
-            "name": "National Mean Temperature (C)",
-            "expression": "AVERAGE('fact_weather_trends'[national_avg_temperature])",
-            "formatString": "0.0 \"\u00b0C\""
-          },
-          {
-            "name": "Record Coldest Temperature",
-            "expression": "-34.62",
-            "formatString": "0.00 \"\u00b0C\""
-          },
-          {
-            "name": "Record Warmest Temperature",
-            "expression": "43.52",
-            "formatString": "0.00 \"\u00b0C\""
-          },
-          {
-            "name": "National Mean Daily Rainfall (mm)",
-            "expression": "AVERAGE('fact_weather_trends'[national_avg_daily_rainfall])",
-            "formatString": "0.00 \"mm\""
-          },
-          {
-            "name": "Sub-Zero Frost Observations",
-            "expression": "SUM('fact_weather_trends'[subzero_observations])",
-            "formatString": "#,##0"
-          },
-          {
-            "name": "Extreme Rainfall Events (>100mm)",
-            "expression": "SUM('fact_weather_trends'[extreme_rainfall_events])",
-            "formatString": "#,##0"
           }
         ]
       },
@@ -144,71 +230,183 @@
         "columns": [
           {
             "name": "date_key",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "int64",
-            "sourceColumn": "date_key"
+            "lineageTag": "202c48b8-9f8a-4a2b-89a1-913708268fb9",
+            "sourceColumn": "date_key",
+            "summarizeBy": "none"
           },
           {
             "name": "full_date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              },
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "dateTime",
-            "sourceColumn": "full_date"
+            "formatString": "Long Date",
+            "lineageTag": "b1daff6c-2181-42cc-8460-778c199b48e4",
+            "sourceColumn": "full_date",
+            "summarizeBy": "none",
+            "variations": [
+              {
+                "name": "Variation",
+                "defaultHierarchy": {
+                  "hierarchy": "Date Hierarchy",
+                  "table": "LocalDateTable_3473a5c6-c4ff-434b-a315-954d5b53b744"
+                },
+                "isDefault": true,
+                "relationship": "a04cee9d-d90f-4f3f-9e86-fccdafd42781"
+              }
+            ]
           },
           {
             "name": "year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "int64",
-            "sourceColumn": "year"
+            "lineageTag": "df904700-5b0d-473f-b2cc-c7e90083b5f8",
+            "sourceColumn": "year",
+            "summarizeBy": "sum"
           },
           {
             "name": "month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "int64",
-            "sourceColumn": "month"
+            "lineageTag": "8432f199-f6a4-429e-a0c2-365031337675",
+            "sourceColumn": "month",
+            "summarizeBy": "sum"
           },
           {
             "name": "month_name",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "string",
-            "sourceColumn": "month_name"
+            "lineageTag": "874cdb5a-c2cf-4d85-80a4-049febabf0bc",
+            "sourceColumn": "month_name",
+            "summarizeBy": "none"
           },
           {
             "name": "day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "int64",
-            "sourceColumn": "day"
+            "lineageTag": "5143118e-a281-4282-88be-25fa468da1ea",
+            "sourceColumn": "day",
+            "summarizeBy": "sum"
           },
           {
             "name": "day_of_year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "int64",
-            "sourceColumn": "day_of_year"
+            "lineageTag": "1352f2e1-c950-4c64-8cee-003680551a58",
+            "sourceColumn": "day_of_year",
+            "summarizeBy": "sum"
           },
           {
             "name": "quarter",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "int64",
-            "sourceColumn": "quarter"
+            "lineageTag": "ee058ce1-850d-4290-86f7-ff2bb9047508",
+            "sourceColumn": "quarter",
+            "summarizeBy": "sum"
           },
           {
             "name": "day_of_week",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "int64",
-            "sourceColumn": "day_of_week"
+            "lineageTag": "2dff1ba4-5d5c-4903-914c-4111a9cff066",
+            "sourceColumn": "day_of_week",
+            "summarizeBy": "sum"
           },
           {
             "name": "day_name",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "string",
-            "sourceColumn": "day_name"
+            "lineageTag": "4d9dc32d-c766-46ad-886a-0be84463caa9",
+            "sourceColumn": "day_name",
+            "summarizeBy": "none"
           },
           {
             "name": "is_weekend",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "int64",
-            "sourceColumn": "is_weekend"
+            "lineageTag": "7f69c516-efc7-4617-a7dc-09b2d75e2246",
+            "sourceColumn": "is_weekend",
+            "summarizeBy": "sum"
           },
           {
             "name": "agricultural_year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "string",
-            "sourceColumn": "agricultural_year"
+            "lineageTag": "884faaf6-21f0-4a3e-976b-2fd265c76576",
+            "sourceColumn": "agricultural_year",
+            "summarizeBy": "none"
           }
         ],
+        "lineageTag": "5655da34-876a-47c4-9c81-067dfac791d8",
         "partitions": [
           {
             "name": "dim_date-Partition",
             "mode": "import",
             "source": {
-              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(File.Contents(\"C:\\\\Users\\\\Gaurish16\\\\OneDrive\\\\Desktop\\\\AgriPulse-India\\\\powerbi\\\\data\\\\dim_date.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
@@ -216,7 +414,8 @@
                 "    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{\"date_key\", Int64.Type}, {\"full_date\", type date}, {\"year\", Int64.Type}, {\"month\", Int64.Type}, {\"month_name\", type text}, {\"day\", Int64.Type}, {\"day_of_year\", Int64.Type}, {\"quarter\", Int64.Type}, {\"day_of_week\", Int64.Type}, {\"day_name\", type text}, {\"is_weekend\", Int64.Type}, {\"agricultural_year\", type text}})",
                 "in",
                 "    ChangedTypes"
-              ]
+              ],
+              "type": "m"
             }
           }
         ]
@@ -227,62 +426,71 @@
           {
             "name": "location_key",
             "dataType": "string",
+            "lineageTag": "a62d16db-d0aa-4d36-a0eb-7f7e393489a5",
             "sourceColumn": "location_key"
           },
           {
             "name": "state_name",
+            "dataCategory": "StateOrProvince",
             "dataType": "string",
-            "sourceColumn": "state_name",
-            "dataCategory": "StateOrProvince"
+            "lineageTag": "55dd07d3-8a06-40a6-87d1-45d1ec55ebe5",
+            "sourceColumn": "state_name"
           },
           {
             "name": "district_name",
+            "dataCategory": "County",
             "dataType": "string",
-            "sourceColumn": "district_name",
-            "dataCategory": "County"
+            "lineageTag": "703b92af-eba2-4df1-9e0f-9420b3ec9d0c",
+            "sourceColumn": "district_name"
           },
           {
             "name": "market_name",
             "dataType": "string",
+            "lineageTag": "a7486337-0372-424d-afdd-095e4cd91b92",
             "sourceColumn": "market_name"
           },
           {
             "name": "location_type",
             "dataType": "string",
+            "lineageTag": "dd96b1b0-e39e-4103-922c-a0c45eacb8da",
             "sourceColumn": "location_type"
           },
           {
             "name": "latitude",
+            "dataCategory": "Latitude",
             "dataType": "double",
-            "sourceColumn": "latitude",
-            "dataCategory": "Latitude"
+            "lineageTag": "e6dc530e-6f41-46cd-bfc6-fb6bd1c95558",
+            "sourceColumn": "latitude"
           },
           {
             "name": "longitude",
+            "dataCategory": "Longitude",
             "dataType": "double",
-            "sourceColumn": "longitude",
-            "dataCategory": "Longitude"
+            "lineageTag": "7decc99a-b7d6-4385-820f-c97e33f6d5e0",
+            "sourceColumn": "longitude"
           },
           {
             "name": "region",
             "dataType": "string",
+            "lineageTag": "35330d7d-fec7-4dbf-8640-11608e5c64fa",
             "sourceColumn": "region"
           }
         ],
+        "lineageTag": "12a3c8a0-49ad-4632-9a35-1cd62f4edd57",
         "partitions": [
           {
             "name": "dim_location-Partition",
             "mode": "import",
             "source": {
-              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(File.Contents(\"C:\\\\Users\\\\Gaurish16\\\\OneDrive\\\\Desktop\\\\AgriPulse-India\\\\powerbi\\\\data\\\\dim_location.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
                 "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
-                "    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{\"location_key\", type text}, {\"state_name\", type text}, {\"district_name\", type text}, {\"market_name\", type text}, {\"location_type\", type text}, {\"region\", type text}})",
+                "    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{\"location_key\", type text}, {\"state_name\", type text}, {\"district_name\", type text}, {\"market_name\", type text}, {\"location_type\", type text}, {\"latitude\", type number}, {\"longitude\", type number}, {\"region\", type text}})",
                 "in",
                 "    ChangedTypes"
-              ]
+              ],
+              "type": "m"
             }
           }
         ]
@@ -293,40 +501,46 @@
           {
             "name": "commodity_key",
             "dataType": "string",
+            "lineageTag": "ec1076ca-7467-4028-a539-bdb3d08cfa0c",
             "sourceColumn": "commodity_key"
           },
           {
             "name": "commodity_name",
             "dataType": "string",
+            "lineageTag": "60614847-c2bd-4195-8f56-0d2e71f3a212",
             "sourceColumn": "commodity_name"
           },
           {
             "name": "commodity_group",
             "dataType": "string",
+            "lineageTag": "df53031e-5e37-4ec6-bfdb-fe7f5523869e",
             "sourceColumn": "commodity_group"
           },
           {
             "name": "variety_name",
             "dataType": "string",
+            "lineageTag": "f3945e98-e9fb-45e7-b267-edef9323a203",
             "sourceColumn": "variety_name"
           },
           {
             "name": "grade",
             "dataType": "string",
+            "lineageTag": "d26ca9d3-d2ed-4ba5-af04-cdb3d43f51aa",
             "sourceColumn": "grade"
           },
           {
             "name": "standard_unit",
             "dataType": "string",
+            "lineageTag": "e474a2f3-39ef-4d46-b705-83eb1eebd5a1",
             "sourceColumn": "standard_unit"
           }
         ],
+        "lineageTag": "6cee726b-16dc-4e02-9e22-1e59bf9f5c02",
         "partitions": [
           {
             "name": "dim_commodity-Partition",
             "mode": "import",
             "source": {
-              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(File.Contents(\"C:\\\\Users\\\\Gaurish16\\\\OneDrive\\\\Desktop\\\\AgriPulse-India\\\\powerbi\\\\data\\\\dim_commodity.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
@@ -334,7 +548,8 @@
                 "    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{\"commodity_key\", type text}, {\"commodity_name\", type text}, {\"commodity_group\", type text}, {\"variety_name\", type text}, {\"grade\", type text}, {\"standard_unit\", type text}})",
                 "in",
                 "    ChangedTypes"
-              ]
+              ],
+              "type": "m"
             }
           }
         ]
@@ -344,96 +559,248 @@
         "columns": [
           {
             "name": "mandi_fact_key",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "string",
-            "sourceColumn": "mandi_fact_key"
+            "lineageTag": "1878d90f-7ae4-403c-b6cb-d9c2f65d1011",
+            "sourceColumn": "mandi_fact_key",
+            "summarizeBy": "none"
           },
           {
             "name": "date_key",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "int64",
-            "sourceColumn": "date_key"
+            "lineageTag": "715c9190-66a7-4831-ac07-13aa706f25cc",
+            "sourceColumn": "date_key",
+            "summarizeBy": "none"
           },
           {
             "name": "arrival_date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              },
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "dateTime",
-            "sourceColumn": "arrival_date"
+            "formatString": "Long Date",
+            "lineageTag": "53520e7b-85b8-4d95-b9a9-e1d9415a3b9d",
+            "sourceColumn": "arrival_date",
+            "summarizeBy": "none",
+            "variations": [
+              {
+                "name": "Variation",
+                "defaultHierarchy": {
+                  "hierarchy": "Date Hierarchy",
+                  "table": "LocalDateTable_eb00edee-d866-4972-80c7-5dc7b27359c5"
+                },
+                "isDefault": true,
+                "relationship": "ced13757-dc49-4541-a8c8-24094096a23e"
+              }
+            ]
           },
           {
             "name": "state_name",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "string",
-            "sourceColumn": "state_name"
+            "lineageTag": "be2fe812-8a7a-474c-ad86-d36f2538f0ff",
+            "sourceColumn": "state_name",
+            "summarizeBy": "none"
           },
           {
             "name": "district_name",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "string",
-            "sourceColumn": "district_name"
+            "lineageTag": "c5ba956d-8444-4234-9e8c-323ddd79f311",
+            "sourceColumn": "district_name",
+            "summarizeBy": "none"
           },
           {
             "name": "market_name",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "string",
-            "sourceColumn": "market_name"
+            "lineageTag": "a98219e2-f96e-4071-bb0b-a80c168b2719",
+            "sourceColumn": "market_name",
+            "summarizeBy": "none"
           },
           {
             "name": "commodity_name",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "string",
-            "sourceColumn": "commodity_name"
+            "lineageTag": "eb3e9237-ef16-4aaf-81d1-03390252ee83",
+            "sourceColumn": "commodity_name",
+            "summarizeBy": "none"
           },
           {
             "name": "variety_name",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "string",
-            "sourceColumn": "variety_name"
+            "lineageTag": "db9b27be-6ad4-4ddb-800f-16020e512c5d",
+            "sourceColumn": "variety_name",
+            "summarizeBy": "none"
           },
           {
             "name": "grade",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "string",
-            "sourceColumn": "grade"
+            "lineageTag": "dd706b49-acc9-47bd-8ea0-fa87f91590d1",
+            "sourceColumn": "grade",
+            "summarizeBy": "none"
           },
           {
             "name": "modal_price_inr_quintal",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "double",
-            "sourceColumn": "modal_price_inr_quintal"
+            "lineageTag": "296952cd-a0f2-4daf-9ce8-00fc33f98453",
+            "sourceColumn": "modal_price_inr_quintal",
+            "summarizeBy": "sum"
           },
           {
             "name": "min_price_inr_quintal",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "double",
-            "sourceColumn": "min_price_inr_quintal"
+            "lineageTag": "c52caedc-e581-45ce-a65d-32d26786896e",
+            "sourceColumn": "min_price_inr_quintal",
+            "summarizeBy": "sum"
           },
           {
             "name": "max_price_inr_quintal",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "double",
-            "sourceColumn": "max_price_inr_quintal"
+            "lineageTag": "981215a8-a597-46e1-aa1d-925fbd01474e",
+            "sourceColumn": "max_price_inr_quintal",
+            "summarizeBy": "sum"
           },
           {
             "name": "price_spread_inr_quintal",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "double",
-            "sourceColumn": "price_spread_inr_quintal"
+            "lineageTag": "b5b7fcb3-9b21-4b06-9389-70b403551121",
+            "sourceColumn": "price_spread_inr_quintal",
+            "summarizeBy": "sum"
           },
           {
             "name": "arrival_quantity_quintals",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "double",
-            "sourceColumn": "arrival_quantity_quintals"
+            "lineageTag": "23442dad-9e04-46a8-945e-caf470ac2f54",
+            "sourceColumn": "arrival_quantity_quintals",
+            "summarizeBy": "sum"
           },
           {
             "name": "currency",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "string",
-            "sourceColumn": "currency"
+            "lineageTag": "e6562b23-b9f5-4658-8eda-29221237711a",
+            "sourceColumn": "currency",
+            "summarizeBy": "none"
           },
           {
             "name": "price_unit",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "string",
-            "sourceColumn": "price_unit"
+            "lineageTag": "7d7a7e01-7cc0-4bc3-8c73-2cecb2fba10f",
+            "sourceColumn": "price_unit",
+            "summarizeBy": "none"
           },
           {
             "name": "is_price_relation_valid",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
             "dataType": "int64",
-            "sourceColumn": "is_price_relation_valid"
+            "lineageTag": "7f2ff9d5-b9d0-4db8-8400-4b2074434115",
+            "sourceColumn": "is_price_relation_valid",
+            "summarizeBy": "sum"
           }
         ],
+        "lineageTag": "1cf25a7c-e71e-44b8-aafc-c0c145be8767",
         "partitions": [
           {
             "name": "fact_mandi_prices-Partition",
             "mode": "import",
             "source": {
-              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(File.Contents(\"C:\\\\Users\\\\Gaurish16\\\\OneDrive\\\\Desktop\\\\AgriPulse-India\\\\powerbi\\\\data\\\\fact_mandi_prices.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
@@ -441,7 +808,8 @@
                 "    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{\"mandi_fact_key\", type text}, {\"date_key\", Int64.Type}, {\"arrival_date\", type date}, {\"state_name\", type text}, {\"district_name\", type text}, {\"market_name\", type text}, {\"commodity_name\", type text}, {\"variety_name\", type text}, {\"grade\", type text}, {\"modal_price_inr_quintal\", type number}, {\"min_price_inr_quintal\", type number}, {\"max_price_inr_quintal\", type number}, {\"price_spread_inr_quintal\", type number}, {\"arrival_quantity_quintals\", type number}, {\"currency\", type text}, {\"price_unit\", type text}, {\"is_price_relation_valid\", Int64.Type}})",
                 "in",
                 "    ChangedTypes"
-              ]
+              ],
+              "type": "m"
             }
           }
         ]
@@ -452,85 +820,100 @@
           {
             "name": "crop_fact_key",
             "dataType": "string",
+            "lineageTag": "c69670c4-4b9c-46f2-b307-f7e0dd722831",
             "sourceColumn": "crop_fact_key"
           },
           {
             "name": "crop_year",
             "dataType": "int64",
+            "lineageTag": "0c5eada0-a1b3-4038-84ec-3c44433e0d3d",
             "sourceColumn": "crop_year"
           },
           {
             "name": "state_name",
             "dataType": "string",
+            "lineageTag": "bda8d885-eb30-4735-b0cc-04460369e333",
             "sourceColumn": "state_name"
           },
           {
             "name": "district_name",
             "dataType": "string",
+            "lineageTag": "b6f80fbd-82d2-4168-b6c1-19d89563a45a",
             "sourceColumn": "district_name"
           },
           {
             "name": "crop_name",
             "dataType": "string",
+            "lineageTag": "69276b5c-0143-4724-87aa-55301f6c096e",
             "sourceColumn": "crop_name"
           },
           {
             "name": "season",
             "dataType": "string",
+            "lineageTag": "cdb36260-0a61-46f0-968f-34b918b45c3b",
             "sourceColumn": "season"
           },
           {
             "name": "area_hectares",
             "dataType": "double",
+            "lineageTag": "51060a17-abb5-4b38-897b-fb2a92667da6",
             "sourceColumn": "area_hectares"
           },
           {
             "name": "production",
             "dataType": "double",
+            "lineageTag": "51df8d4a-774a-4136-8452-b77032cbcd3d",
             "sourceColumn": "production"
           },
           {
             "name": "production_unit",
             "dataType": "string",
+            "lineageTag": "e559bdd2-c8d0-41be-9e4d-558f0323f83a",
             "sourceColumn": "production_unit"
           },
           {
             "name": "production_tonnes",
             "dataType": "double",
+            "lineageTag": "437f3da0-0340-4924-bd0d-5073a65b35a9",
             "sourceColumn": "production_tonnes"
           },
           {
             "name": "production_coconut_nuts",
             "dataType": "double",
+            "lineageTag": "e7ef26c7-a1ba-42ac-ac96-14a494c55f4a",
             "sourceColumn": "production_coconut_nuts"
           },
           {
             "name": "yield_tonnes_per_hectare",
             "dataType": "double",
+            "lineageTag": "bfb88f42-0d50-4570-97e2-7cfe76891fb4",
             "sourceColumn": "yield_tonnes_per_hectare"
           },
           {
             "name": "yield_coconut_nuts_per_hectare",
             "dataType": "double",
+            "lineageTag": "bad2d0e8-f591-4315-ad36-659e5c6743e6",
             "sourceColumn": "yield_coconut_nuts_per_hectare"
           },
           {
             "name": "is_production_missing",
             "dataType": "int64",
+            "lineageTag": "be72ed56-6231-470a-87b4-f9d3e1ca376e",
             "sourceColumn": "is_production_missing"
           },
           {
             "name": "is_incomplete_year",
             "dataType": "int64",
+            "lineageTag": "84c19fd9-321f-4d4e-9305-d367e21e9700",
             "sourceColumn": "is_incomplete_year"
           }
         ],
+        "lineageTag": "29fc0110-02d1-4fac-bd55-2f9c10227660",
         "partitions": [
           {
             "name": "fact_crop_production-Partition",
             "mode": "import",
             "source": {
-              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(File.Contents(\"C:\\\\Users\\\\Gaurish16\\\\OneDrive\\\\Desktop\\\\AgriPulse-India\\\\powerbi\\\\data\\\\fact_crop_production.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
@@ -538,7 +921,8 @@
                 "    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{\"crop_fact_key\", type text}, {\"crop_year\", Int64.Type}, {\"state_name\", type text}, {\"district_name\", type text}, {\"crop_name\", type text}, {\"season\", type text}, {\"area_hectares\", type number}, {\"production\", type number}, {\"production_unit\", type text}, {\"production_tonnes\", type number}, {\"production_coconut_nuts\", type number}, {\"yield_tonnes_per_hectare\", type number}, {\"yield_coconut_nuts_per_hectare\", type number}, {\"is_production_missing\", Int64.Type}, {\"is_incomplete_year\", Int64.Type}})",
                 "in",
                 "    ChangedTypes"
-              ]
+              ],
+              "type": "m"
             }
           }
         ]
@@ -549,65 +933,76 @@
           {
             "name": "year",
             "dataType": "int64",
+            "lineageTag": "03e11d6f-c47e-4d39-83b1-9af2be9dde38",
             "sourceColumn": "year"
           },
           {
             "name": "month",
             "dataType": "int64",
+            "lineageTag": "c8cacfa9-1c73-4775-8909-bc356e603e96",
             "sourceColumn": "month"
           },
           {
             "name": "period_label",
             "dataType": "string",
+            "lineageTag": "17b9286a-363e-4216-a148-82918e6f5ea4",
             "sourceColumn": "period_label"
           },
           {
             "name": "total_observations",
             "dataType": "int64",
+            "lineageTag": "58cfc3ca-ae34-4096-9126-0dfac88b6cbc",
             "sourceColumn": "total_observations"
           },
           {
             "name": "national_avg_temperature",
             "dataType": "double",
+            "lineageTag": "a1b1bc4b-da22-4569-b912-9e943e4dbfab",
             "sourceColumn": "national_avg_temperature"
           },
           {
             "name": "national_min_temperature",
             "dataType": "double",
+            "lineageTag": "1b86551f-3eca-4687-a02d-91b4f9004f35",
             "sourceColumn": "national_min_temperature"
           },
           {
             "name": "national_max_temperature",
             "dataType": "double",
+            "lineageTag": "3db24fc5-2fa3-400c-a5b9-26d9319275bb",
             "sourceColumn": "national_max_temperature"
           },
           {
             "name": "national_avg_daily_rainfall",
             "dataType": "double",
+            "lineageTag": "4198d331-c673-4a98-b774-56cc2ea9f444",
             "sourceColumn": "national_avg_daily_rainfall"
           },
           {
             "name": "national_total_rainfall",
             "dataType": "double",
+            "lineageTag": "b5b941a4-ad7e-4fba-833f-4fcc91b05146",
             "sourceColumn": "national_total_rainfall"
           },
           {
             "name": "subzero_observations",
             "dataType": "int64",
+            "lineageTag": "a453ef78-1f0f-47fd-8613-462877b7ff3f",
             "sourceColumn": "subzero_observations"
           },
           {
             "name": "extreme_rainfall_events",
             "dataType": "int64",
+            "lineageTag": "88c0551d-e802-4979-a37a-e2b64c873b5e",
             "sourceColumn": "extreme_rainfall_events"
           }
         ],
+        "lineageTag": "af378247-7e9b-4dd8-b4e5-98ddcf803995",
         "partitions": [
           {
             "name": "fact_weather_trends-Partition",
             "mode": "import",
             "source": {
-              "type": "m",
               "expression": [
                 "let",
                 "    Source = Csv.Document(File.Contents(\"C:\\\\Users\\\\Gaurish16\\\\OneDrive\\\\Desktop\\\\AgriPulse-India\\\\powerbi\\\\data\\\\fact_weather_trends.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
@@ -615,40 +1010,633 @@
                 "    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{\"year\", Int64.Type}, {\"month\", Int64.Type}, {\"period_label\", type text}, {\"total_observations\", Int64.Type}, {\"national_avg_temperature\", type number}, {\"national_min_temperature\", type number}, {\"national_max_temperature\", type number}, {\"national_avg_daily_rainfall\", type number}, {\"national_total_rainfall\", type number}, {\"subzero_observations\", Int64.Type}, {\"extreme_rainfall_events\", Int64.Type}})",
                 "in",
                 "    ChangedTypes"
-              ]
+              ],
+              "type": "m"
             }
           }
         ]
-      }
-    ],
-    "relationships": [
-      {
-        "name": "Date_To_MandiPrices",
-        "fromTable": "fact_mandi_prices",
-        "fromColumn": "date_key",
-        "toTable": "dim_date",
-        "toColumn": "date_key"
       },
       {
-        "name": "Commodity_To_MandiPrices",
-        "fromTable": "fact_mandi_prices",
-        "fromColumn": "commodity_name",
-        "toTable": "dim_commodity",
-        "toColumn": "commodity_name"
+        "name": "DateTableTemplate_b903d12b-5a3d-4520-b441-329cc54eab7c",
+        "annotations": [
+          {
+            "name": "__PBI_TemplateDateTable",
+            "value": "true"
+          },
+          {
+            "name": "DefaultItem",
+            "value": "DateHierarchy"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataCategory": "PaddedDateTableDates",
+            "dataType": "dateTime",
+            "formatString": "General Date",
+            "isHidden": true,
+            "isNameInferred": true,
+            "lineageTag": "7573c4a0-5934-4a37-ba25-d279427c29a5",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ],
+            "dataCategory": "Years",
+            "dataType": "int64",
+            "expression": "YEAR([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "69e2bbe2-fbc0-462f-be94-c99cab4a17ac",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "MonthNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ],
+            "dataCategory": "MonthOfYear",
+            "dataType": "int64",
+            "expression": "MONTH([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "0eb5c20a-6ebf-46fd-9806-6e460247cc3d",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ],
+            "dataCategory": "Months",
+            "dataType": "string",
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "isHidden": true,
+            "lineageTag": "2aab7a97-e8cf-4358-aa4e-47940d7c1083",
+            "sortByColumn": "MonthNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "QuarterNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ],
+            "dataCategory": "QuarterOfYear",
+            "dataType": "int64",
+            "expression": "INT(([MonthNo] + 2) / 3)",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "463d2893-0b60-4ff3-80d2-0150747f60f4",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Quarter",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ],
+            "dataCategory": "Quarters",
+            "dataType": "string",
+            "expression": "\"Qtr \" & [QuarterNo]",
+            "isHidden": true,
+            "lineageTag": "e63b9616-4d3e-4c81-b446-241dc091b5aa",
+            "sortByColumn": "QuarterNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ],
+            "dataCategory": "DayOfMonth",
+            "dataType": "int64",
+            "expression": "DAY([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "eede322c-98e7-46aa-ac37-3414088ada83",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Date Hierarchy",
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ],
+            "levels": [
+              {
+                "name": "Year",
+                "column": "Year",
+                "lineageTag": "b6a09f82-76c7-431b-ae8b-bc63f172b643",
+                "ordinal": 0
+              },
+              {
+                "name": "Quarter",
+                "column": "Quarter",
+                "lineageTag": "493b2682-595b-4355-ad95-eb25b2b770c4",
+                "ordinal": 1
+              },
+              {
+                "name": "Month",
+                "column": "Month",
+                "lineageTag": "9853ebe6-4009-4fa3-9d3e-6d946c61a365",
+                "ordinal": 2
+              },
+              {
+                "name": "Day",
+                "column": "Day",
+                "lineageTag": "e6cae936-ecba-4f82-87b2-28a10b42bbd8",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "27b32566-d97c-4c58-88bd-84ea35fc9699"
+          }
+        ],
+        "isHidden": true,
+        "isPrivate": true,
+        "lineageTag": "caa8f3d5-d0cb-4c7b-af1c-5e737d526c97",
+        "partitions": [
+          {
+            "name": "DateTableTemplate_b903d12b-5a3d-4520-b441-329cc54eab7c",
+            "mode": "import",
+            "source": {
+              "expression": "Calendar(Date(2015,1,1), Date(2015,1,1))",
+              "type": "calculated"
+            }
+          }
+        ]
       },
       {
-        "name": "Location_To_MandiPrices",
-        "fromTable": "fact_mandi_prices",
-        "fromColumn": "state_name",
-        "toTable": "dim_location",
-        "toColumn": "state_name"
+        "name": "LocalDateTable_3473a5c6-c4ff-434b-a315-954d5b53b744",
+        "annotations": [
+          {
+            "name": "__PBI_LocalDateTable",
+            "value": "true"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataCategory": "PaddedDateTableDates",
+            "dataType": "dateTime",
+            "formatString": "General Date",
+            "isHidden": true,
+            "isNameInferred": true,
+            "lineageTag": "db271255-e1d2-433c-aa8f-32f7dcade4a9",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ],
+            "dataCategory": "Years",
+            "dataType": "int64",
+            "expression": "YEAR([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "11f6410a-7159-4dfa-91f8-f368fb2980d6",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "MonthNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ],
+            "dataCategory": "MonthOfYear",
+            "dataType": "int64",
+            "expression": "MONTH([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "9713dc54-746b-411e-8252-31f1d1cd68a2",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ],
+            "dataCategory": "Months",
+            "dataType": "string",
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "isHidden": true,
+            "lineageTag": "d725471b-c499-4c15-9322-b79a8556dcaa",
+            "sortByColumn": "MonthNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "QuarterNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ],
+            "dataCategory": "QuarterOfYear",
+            "dataType": "int64",
+            "expression": "INT(([MonthNo] + 2) / 3)",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "cd19ab11-5ada-4a4d-8ae6-1d0af27f8d47",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Quarter",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ],
+            "dataCategory": "Quarters",
+            "dataType": "string",
+            "expression": "\"Qtr \" & [QuarterNo]",
+            "isHidden": true,
+            "lineageTag": "3fa0d960-bb70-4c83-a076-77e5dcd8e216",
+            "sortByColumn": "QuarterNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ],
+            "dataCategory": "DayOfMonth",
+            "dataType": "int64",
+            "expression": "DAY([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "1258d010-8256-4137-9c80-813dcc3f6a06",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Date Hierarchy",
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ],
+            "levels": [
+              {
+                "name": "Year",
+                "column": "Year",
+                "lineageTag": "35d26b39-4b2b-4f13-8745-84b64e464b10",
+                "ordinal": 0
+              },
+              {
+                "name": "Quarter",
+                "column": "Quarter",
+                "lineageTag": "f50854e1-265d-413c-ac12-b4800820a559",
+                "ordinal": 1
+              },
+              {
+                "name": "Month",
+                "column": "Month",
+                "lineageTag": "0ccb3e45-725d-40a0-9d9a-f7b912d45f9b",
+                "ordinal": 2
+              },
+              {
+                "name": "Day",
+                "column": "Day",
+                "lineageTag": "edc16380-3f23-441f-ab0c-40c9b363f4cb",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "2240c46e-a077-49e3-bf6d-78ab45bf6686"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "84b2b9e1-4c87-42c0-a2de-203d56d0bd5e",
+        "partitions": [
+          {
+            "name": "LocalDateTable_3473a5c6-c4ff-434b-a315-954d5b53b744",
+            "mode": "import",
+            "source": {
+              "expression": "Calendar(Date(Year(MIN('dim_date'[full_date])), 1, 1), Date(Year(MAX('dim_date'[full_date])), 12, 31))",
+              "type": "calculated"
+            }
+          }
+        ],
+        "showAsVariationsOnly": true
       },
       {
-        "name": "Location_To_CropProduction",
-        "fromTable": "fact_crop_production",
-        "fromColumn": "state_name",
-        "toTable": "dim_location",
-        "toColumn": "state_name"
+        "name": "LocalDateTable_eb00edee-d866-4972-80c7-5dc7b27359c5",
+        "annotations": [
+          {
+            "name": "__PBI_LocalDateTable",
+            "value": "true"
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "dataCategory": "PaddedDateTableDates",
+            "dataType": "dateTime",
+            "formatString": "General Date",
+            "isHidden": true,
+            "isNameInferred": true,
+            "lineageTag": "cd042642-b99b-406f-a5cb-9ff6a034db83",
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          },
+          {
+            "name": "Year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Year"
+              }
+            ],
+            "dataCategory": "Years",
+            "dataType": "int64",
+            "expression": "YEAR([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "d8067830-c88f-4059-b83b-e34656262c9f",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "MonthNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "MonthNumber"
+              }
+            ],
+            "dataCategory": "MonthOfYear",
+            "dataType": "int64",
+            "expression": "MONTH([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "ed556eed-3f7a-461e-9968-674a8d3a961a",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Month"
+              }
+            ],
+            "dataCategory": "Months",
+            "dataType": "string",
+            "expression": "FORMAT([Date], \"MMMM\")",
+            "isHidden": true,
+            "lineageTag": "bb5024bd-0347-46a9-8200-9b0edfa5fb18",
+            "sortByColumn": "MonthNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "QuarterNo",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "QuarterNumber"
+              }
+            ],
+            "dataCategory": "QuarterOfYear",
+            "dataType": "int64",
+            "expression": "INT(([MonthNo] + 2) / 3)",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "474caf41-8db6-445c-9063-137b35f57938",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Quarter",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Quarter"
+              }
+            ],
+            "dataCategory": "Quarters",
+            "dataType": "string",
+            "expression": "\"Qtr \" & [QuarterNo]",
+            "isHidden": true,
+            "lineageTag": "7ce19e53-3707-434d-852c-3a421dd45acb",
+            "sortByColumn": "QuarterNo",
+            "summarizeBy": "none",
+            "type": "calculated"
+          },
+          {
+            "name": "Day",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              },
+              {
+                "name": "TemplateId",
+                "value": "Day"
+              }
+            ],
+            "dataCategory": "DayOfMonth",
+            "dataType": "int64",
+            "expression": "DAY([Date])",
+            "formatString": "0",
+            "isHidden": true,
+            "lineageTag": "a5562082-679a-4b2f-a7e4-20c4dc5b7f57",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Date Hierarchy",
+            "annotations": [
+              {
+                "name": "TemplateId",
+                "value": "DateHierarchy"
+              }
+            ],
+            "levels": [
+              {
+                "name": "Year",
+                "column": "Year",
+                "lineageTag": "257d105f-2d52-40db-a06f-782911555397",
+                "ordinal": 0
+              },
+              {
+                "name": "Quarter",
+                "column": "Quarter",
+                "lineageTag": "36ac8a5e-89e5-414b-873a-b3cad5e89055",
+                "ordinal": 1
+              },
+              {
+                "name": "Month",
+                "column": "Month",
+                "lineageTag": "7a5c1499-e092-4354-93e8-e2f0ef9352eb",
+                "ordinal": 2
+              },
+              {
+                "name": "Day",
+                "column": "Day",
+                "lineageTag": "0261ee0e-83e1-407f-929b-567eafc7bbf3",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "ba7d3b15-4528-4640-966e-3151abf6948a"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "a298f87e-35ac-41bb-9af8-297a3127dab6",
+        "partitions": [
+          {
+            "name": "LocalDateTable_eb00edee-d866-4972-80c7-5dc7b27359c5",
+            "mode": "import",
+            "source": {
+              "expression": "Calendar(Date(Year(MIN('fact_mandi_prices'[arrival_date])), 1, 1), Date(Year(MAX('fact_mandi_prices'[arrival_date])), 12, 31))",
+              "type": "calculated"
+            }
+          }
+        ],
+        "showAsVariationsOnly": true
       }
     ]
   }

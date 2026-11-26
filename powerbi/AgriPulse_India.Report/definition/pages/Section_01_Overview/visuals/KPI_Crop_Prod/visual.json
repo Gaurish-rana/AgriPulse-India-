@@ -1,0 +1,55 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "KPI_Crop_Prod",
+  "position": {
+    "x": 908.85097307386275,
+    "y": 126.48086448807506,
+    "z": 4000,
+    "height": 187.74104683195591,
+    "width": 282.48467075446553,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Total Field Crop Production (Tonnes)"
+                }
+              },
+              "queryRef": "_Measures.Total Field Crop Production (Tonnes)",
+              "nativeQueryRef": "Total Field Crop Production (Tonnes)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Measures"
+                  }
+                },
+                "Property": "Total Field Crop Production (Tonnes)"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "containers": [],
+  "kafka_topics": [
+    "__consumer_offsets",
+    "mandi-prices-clean",
+    "mandi-prices-invalid",
+    "mandi-prices-raw"
+  ],
+  "clickhouse_version": "24.3.18.7"
+}

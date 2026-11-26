@@ -1,19 +1,19 @@
 {
   "pipeline_name": "AgriPulse India Phase 1.5 Batch Processing",
-  "started_at": "2026-11-17T02:06:31.500574",
+  "started_at": "2026-11-23T15:18:17.208310",
   "stages": {
     "mandi_prices": {
       "status": "SUCCESS",
-      "duration_seconds": 0.44,
-      "raw_rows": 12726,
-      "clean_rows": 12726,
+      "duration_seconds": 0.46,
+      "raw_rows": 13140,
+      "clean_rows": 13140,
       "unique_states": 25,
-      "unique_commodities": 253,
+      "unique_commodities": 231,
       "output_file": "data\\processed\\mandi_prices_clean\\mandi_prices_clean.parquet"
     },
     "crop_production": {
       "status": "SUCCESS",
-      "duration_seconds": 2.63,
+      "duration_seconds": 2.78,
       "raw_rows": 246091,
       "clean_rows": 246091,
       "unique_states": 33,
@@ -23,7 +23,7 @@
     },
     "nasa_weather": {
       "status": "SUCCESS",
-      "duration_seconds": 18.11,
+      "duration_seconds": 31.99,
       "raw_files": 784,
       "raw_rows_input": 16177280,
       "consolidated_output_rows": 7121520,
@@ -33,6 +33,6 @@
       "partitions_dir": "data\\processed\\nasa_weather_clean"
     }
   },
-  "completed_at": "2026-11-17T02:06:52.677220",
-  "total_pipeline_duration_seconds": 21.18
+  "completed_at": "2026-11-23T15:18:52.446084",
+  "total_pipeline_duration_seconds": 35.24
 }

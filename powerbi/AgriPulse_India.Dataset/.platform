@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "AgriPulse_India"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "71afc03c-1c38-444f-9862-cf43bf6b4d8a"
+  }
+}

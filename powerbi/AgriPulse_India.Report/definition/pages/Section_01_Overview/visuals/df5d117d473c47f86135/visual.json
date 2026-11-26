@@ -1,0 +1,57 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "df5d117d473c47f86135",
+  "position": {
+    "x": 20.082644628099175,
+    "y": 1050.9917355371902,
+    "z": 10000,
+    "height": 278.92561983471074,
+    "width": 707.35537190082653,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "treemap",
+    "query": {
+      "queryState": {
+        "Group": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_crop_production"
+                    }
+                  },
+                  "Property": "crop_name"
+                }
+              },
+              "queryRef": "fact_crop_production.crop_name",
+              "nativeQueryRef": "crop_name",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Total Field Crop Production (Tonnes)"
+                }
+              },
+              "queryRef": "_Measures.Total Field Crop Production (Tonnes)",
+              "nativeQueryRef": "Total Field Crop Production (Tonnes)"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

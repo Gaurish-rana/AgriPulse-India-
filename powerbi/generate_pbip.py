@@ -34,14 +34,21 @@ pbip_manifest = {
 with open(os.path.join(BASE_DIR, "AgriPulse_India.pbip"), "w", encoding="utf-8") as f:
     json.dump(pbip_manifest, f, indent=2)
 
-# 2. Dataset definition.pbidataset
-dataset_def = {
-    "version": "1.0",
-    "settings": {}
-}
+# 2. Dataset definition.pbism
+pbism_path = os.path.join(DATASET_DIR, "definition.pbism")
+if not os.path.exists(pbism_path):
+    dataset_def = {
+        "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/semanticModel/definitionProperties/1.0.0/schema.json",
+        "version": "4.2",
+        "settings": {}
+    }
+    with open(pbism_path, "w", encoding="utf-8") as f:
+        json.dump(dataset_def, f, indent=2)
 
-with open(os.path.join(DATASET_DIR, "definition.pbidataset"), "w", encoding="utf-8") as f:
-    json.dump(dataset_def, f, indent=2)
+# Ensure legacy definition.pbidataset is removed to avoid PBIP format conflict
+legacy_pbidataset = os.path.join(DATASET_DIR, "definition.pbidataset")
+if os.path.exists(legacy_pbidataset):
+    os.remove(legacy_pbidataset)
 
 # 3. Report definition.pbir
 report_def = {
@@ -101,6 +108,8 @@ dim_location_types = [
     ("district_name", "type text"),
     ("market_name", "type text"),
     ("location_type", "type text"),
+    ("latitude", "type number"),
+    ("longitude", "type number"),
     ("region", "type text"),
 ]
 

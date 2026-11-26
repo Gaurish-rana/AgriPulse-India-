@@ -1,9 +1,9 @@
 {
   "dataset_name": "mandi_prices",
-  "report_generated_at": "2026-11-17T02:06:31.676350",
+  "report_generated_at": "2026-11-26T14:02:21.251839",
   "summary": {
-    "rows_raw_input": 12726,
-    "rows_processed_output": 12726,
+    "rows_raw_input": 12330,
+    "rows_processed_output": 12330,
     "net_row_change": 0,
     "columns_before": 10,
     "columns_after": 15
@@ -24,7 +24,7 @@
         "max_price_inr_quintal",
         "modal_price_inr_quintal"
       ],
-      "records_affected": 12726
+      "records_affected": 12330
     },
     {
       "step": "text_whitespace_stripping",
@@ -37,30 +37,30 @@
         "variety_name",
         "grade"
       ],
-      "records_affected": 12726
+      "records_affected": 12330
     },
     {
       "step": "state_name_standardization",
       "action": "Normalized state names against official Government of India standards using state_name_mapping.csv.",
       "states_mapped": [
-        "Keralam",
         "Chattisgarh",
-        "Pondicherry"
+        "Keralam",
+        "Andaman and Nicobar"
       ],
-      "records_affected": 1300
+      "records_affected": 621
     },
     {
       "step": "date_standardization",
       "action": "Converted arrival_date from DD/MM/YYYY to ISO 8601 YYYY-MM-DD format.",
       "unparseable_dates_found": 0,
-      "records_affected": 12726
+      "records_affected": 12330
     },
     {
       "step": "price_validation",
       "action": "Verified numeric types and validated min <= modal <= max constraint. Flagged in is_price_relation_valid.",
       "invalid_price_logic_records": 0,
       "non_positive_price_records": 0,
-      "records_retained": 12726
+      "records_retained": 12330
     },
     {
       "step": "deduplication",
@@ -71,8 +71,8 @@
   "before_quality_profile": {
     "dataset_name": "mandi_prices",
     "stage": "raw",
-    "timestamp": "2026-11-17T02:06:31.539686",
-    "total_rows": 12726,
+    "timestamp": "2026-11-26T14:02:21.044172",
+    "total_rows": 12330,
     "total_columns": 10,
     "column_names": [
       "state",
@@ -125,18 +125,19 @@
     "exact_duplicates": 0,
     "business_key_duplicates": 0,
     "date_range": {
-      "min_date": "2026-11-16",
-      "max_date": "2026-11-16",
+      "min_date": "2026-11-26",
+      "max_date": "2026-11-26",
       "unparseable_date_count": 0
     },
     "state_summary": {
-      "unique_state_count": 25,
+      "unique_state_count": 26,
       "states": [
+        "Andaman and Nicobar",
         "Andhra Pradesh",
         "Assam",
         "Bihar",
+        "Chandigarh",
         "Chattisgarh",
-        "Goa",
         "Gujarat",
         "Haryana",
         "Himachal Pradesh",
@@ -145,10 +146,10 @@
         "Keralam",
         "Madhya Pradesh",
         "Maharashtra",
+        "Manipur",
         "Meghalaya",
         "Nagaland",
         "Odisha",
-        "Pondicherry",
         "Punjab",
         "Rajasthan",
         "Tamil Nadu",
@@ -160,55 +161,55 @@
       ]
     },
     "item_summary": {
-      "unique_item_count": 253,
+      "unique_item_count": 210,
       "top_10_frequencies": {
-        "Paddy(Common)": 501,
-        "Wheat": 478,
-        "Onion": 459,
-        "Maize": 432,
-        "Tomato": 430,
-        "Brinjal": 420,
-        "Potato": 390,
-        "Soyabean": 341,
-        "Green Chilli": 330,
-        "Cauliflower": 330
+        "Tomato": 421,
+        "Brinjal": 397,
+        "Onion": 381,
+        "Potato": 372,
+        "Green Chilli": 353,
+        "Bhindi(Ladies Finger)": 306,
+        "Cabbage": 299,
+        "Banana": 298,
+        "Cauliflower": 295,
+        "Bottle gourd": 294
       }
     },
     "geo_summary": null,
     "numeric_summary": {
       "min_price": {
-        "count": 12726,
+        "count": 12330,
         "min": 0.01,
-        "p25": 2000.0,
-        "median": 3400.0,
-        "p75": 5800.0,
-        "max": 149000.0,
-        "mean": 4674.134176764734,
-        "std": 6038.164577430235,
+        "p25": 2500.0,
+        "median": 4000.0,
+        "p75": 6000.0,
+        "max": 220000.0,
+        "mean": 5031.567992975426,
+        "std": 5772.483504551486,
         "zero_count": 0,
         "negative_count": 0
       },
       "max_price": {
-        "count": 12726,
+        "count": 12330,
         "min": 0.01,
-        "p25": 2600.0,
-        "median": 4000.0,
-        "p75": 7000.0,
-        "max": 161000.0,
-        "mean": 5733.6191446548,
-        "std": 7152.660796620066,
+        "p25": 3000.0,
+        "median": 4500.0,
+        "p75": 6500.0,
+        "max": 380000.0,
+        "mean": 5780.1816042279,
+        "std": 7004.855797505157,
         "zero_count": 0,
         "negative_count": 0
       },
       "modal_price": {
-        "count": 12726,
+        "count": 12330,
         "min": 0.01,
-        "p25": 2500.0,
-        "median": 3800.0,
-        "p75": 6500.0,
-        "max": 149000.0,
-        "mean": 5265.966359725523,
-        "std": 6465.110691591812,
+        "p25": 2750.0,
+        "median": 4200.0,
+        "p75": 6200.0,
+        "max": 300000.0,
+        "mean": 5417.450355237632,
+        "std": 6335.402294905619,
         "zero_count": 0,
         "negative_count": 0
       }
@@ -217,8 +218,8 @@
   "after_quality_profile": {
     "dataset_name": "mandi_prices",
     "stage": "processed_clean",
-    "timestamp": "2026-11-17T02:06:31.676350",
-    "total_rows": 12726,
+    "timestamp": "2026-11-26T14:02:21.250840",
+    "total_rows": 12330,
     "total_columns": 15,
     "column_names": [
       "state_name",
@@ -291,18 +292,19 @@
     "exact_duplicates": 0,
     "business_key_duplicates": 0,
     "date_range": {
-      "min_date": "2026-11-16",
-      "max_date": "2026-11-16",
+      "min_date": "2026-11-26",
+      "max_date": "2026-11-26",
       "unparseable_date_count": 0
     },
     "state_summary": {
-      "unique_state_count": 25,
+      "unique_state_count": 26,
       "states": [
+        "Andaman And Nicobar",
         "Andhra Pradesh",
         "Assam",
         "Bihar",
+        "Chandigarh",
         "Chhattisgarh",
-        "Goa",
         "Gujarat",
         "Haryana",
         "Himachal Pradesh",
@@ -311,10 +313,10 @@
         "Kerala",
         "Madhya Pradesh",
         "Maharashtra",
+        "Manipur",
         "Meghalaya",
         "Nagaland",
         "Odisha",
-        "Puducherry",
         "Punjab",
         "Rajasthan",
         "Tamil Nadu",
@@ -326,55 +328,55 @@
       ]
     },
     "item_summary": {
-      "unique_item_count": 253,
+      "unique_item_count": 210,
       "top_10_frequencies": {
-        "Paddy(Common)": 501,
-        "Wheat": 478,
-        "Onion": 459,
-        "Maize": 432,
-        "Tomato": 430,
-        "Brinjal": 420,
-        "Potato": 390,
-        "Soyabean": 341,
-        "Green Chilli": 330,
-        "Cauliflower": 330
+        "Tomato": 421,
+        "Brinjal": 397,
+        "Onion": 381,
+        "Potato": 372,
+        "Green Chilli": 353,
+        "Bhindi(Ladies Finger)": 306,
+        "Cabbage": 299,
+        "Banana": 298,
+        "Cauliflower": 295,
+        "Bottle gourd": 294
       }
     },
     "geo_summary": null,
     "numeric_summary": {
       "min_price_inr_quintal": {
-        "count": 12726,
+        "count": 12330,
         "min": 0.01,
-        "p25": 2000.0,
-        "median": 3400.0,
-        "p75": 5800.0,
-        "max": 149000.0,
-        "mean": 4674.134176764734,
-        "std": 6038.164577430235,
+        "p25": 2500.0,
+        "median": 4000.0,
+        "p75": 6000.0,
+        "max": 220000.0,
+        "mean": 5031.567992975426,
+        "std": 5772.483504551486,
         "zero_count": 0,
         "negative_count": 0
       },
       "max_price_inr_quintal": {
-        "count": 12726,
+        "count": 12330,
         "min": 0.01,
-        "p25": 2600.0,
-        "median": 4000.0,
-        "p75": 7000.0,
-        "max": 161000.0,
-        "mean": 5733.6191446548,
-        "std": 7152.660796620066,
+        "p25": 3000.0,
+        "median": 4500.0,
+        "p75": 6500.0,
+        "max": 380000.0,
+        "mean": 5780.1816042279,
+        "std": 7004.855797505157,
         "zero_count": 0,
         "negative_count": 0
       },
       "modal_price_inr_quintal": {
-        "count": 12726,
+        "count": 12330,
         "min": 0.01,
-        "p25": 2500.0,
-        "median": 3800.0,
-        "p75": 6500.0,
-        "max": 149000.0,
-        "mean": 5265.966359725523,
-        "std": 6465.110691591812,
+        "p25": 2750.0,
+        "median": 4200.0,
+        "p75": 6200.0,
+        "max": 300000.0,
+        "mean": 5417.450355237632,
+        "std": 6335.402294905619,
         "zero_count": 0,
         "negative_count": 0
       }

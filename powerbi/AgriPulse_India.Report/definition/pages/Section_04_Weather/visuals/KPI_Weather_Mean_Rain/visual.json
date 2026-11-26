@@ -1,0 +1,14 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "KPI_Weather_Mean_Rain",
+  "position": {
+    "x": 770,
+    "y": 85,
+    "z": 4000,
+    "height": 110,
+    "width": 240
+  },
+  "visual": {
+    "visualType": "card"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "phase1": {
+    "status": "PASS",
+    "checks": [
+      {
+        "check": "Mandi Raw Dataset",
+        "expected_records": 12726,
+        "actual_records": 12726,
+        "files": [
+          "data/raw/mandi\\mandi_prices_20261117_013236.csv"
+        ],
+        "status": "PASS"
+      },
+      {
+        "check": "Crop Production Raw Dataset",
+        "expected_records": 246091,
+        "actual_records": 246091,
+        "file": "data/raw/crop_production/crop_production.csv",
+        "file_size_bytes": 15562833,
+        "status": "PASS"
+      },
+      {
+        "check": "NASA Weather Raw Files",
+        "expected_files": 784,
+        "actual_files": 784,
+        "initially_acquired_records": 16177280,
+        "cleaned_records": 7121520,
+        "explanation_of_difference": "Initial raw downloads (16.17M) contain duplicate coordinates across overlapping spatial bounding box queries and separate daily files for precipitation (PRECTOTCORR) and temperature (T2M). The cleaning pipeline spatial-temporally joins both parameters by (date, latitude, longitude) and removes spatial overlaps, resulting in exactly 7,121,520 unified multi-parameter meteorology records.",
+        "status": "PASS"
+      }
+    ]
+  },
+  "phase1_5": {
+    "status": "PASS",
+    "checks": [
+      {
+        "check": "Clean Mandi Parquet",
+        "expected_records": 12726,
+        "actual_records": 12726,
+        "status": "PASS"
+      },
+      {
+        "check": "Clean Crop Production Parquet",
+        "expected_records": 246091,
+        "actual_records": 246091,
+        "missing_production_count": 3730,
+        "is_production_missing_flag_count": 3730,
+        "missing_not_converted_to_zero": true,
+        "coconut_nuts_separate_from_tonnes": true,
+        "coconut_records_count": 1957,
+        "field_crop_records_count": 236881,
+        "status": "PASS"
+      },
+      {
+        "check": "Clean NASA Weather Parquet",
+        "expected_records": 7121520,
+        "actual_records": 7121520,
+        "coldest_temperature_recorded": -34.62,
+        "warmest_temperature_recorded": 43.52,
+        "valid_negative_temperatures_preserved": true,
+        "status": "PASS"
+      }
+    ]
+  }
+}

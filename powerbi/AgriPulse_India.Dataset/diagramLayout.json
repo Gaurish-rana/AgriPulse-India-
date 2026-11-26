@@ -1,0 +1,113 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1083.0761030226047,
+            "y": 516.411342668668
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "17dd1166-8c88-46c3-a388-a3b22ddefd0e",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 161.07230209259319
+          },
+          "nodeIndex": "dim_commodity",
+          "nodeLineageTag": "6cee726b-16dc-4e02-9e22-1e59bf9f5c02",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 417.56659290201736,
+            "y": -50
+          },
+          "nodeIndex": "dim_date",
+          "nodeLineageTag": "5655da34-876a-47c4-9c81-067dfac791d8",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 580.7872492447766,
+            "y": 657.28391016905982
+          },
+          "nodeIndex": "dim_location",
+          "nodeLineageTag": "12a3c8a0-49ad-4632-9a35-1cd62f4edd57",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 849.0761030226048,
+            "y": 982.822685337336
+          },
+          "nodeIndex": "fact_crop_production",
+          "nodeLineageTag": "29fc0110-02d1-4fac-bd55-2f9c10227660",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 336.03553865251297,
+            "y": 303.72899182558626
+          },
+          "nodeIndex": "fact_mandi_prices",
+          "nodeLineageTag": "1cf25a7c-e71e-44b8-aafc-c0c145be8767",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1367.0761030226047,
+            "y": 516.411342668668
+          },
+          "nodeIndex": "fact_weather_trends",
+          "nodeLineageTag": "af378247-7e9b-4dd8-b4e5-98ddcf803995",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}
