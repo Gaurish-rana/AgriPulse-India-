@@ -226,12 +226,12 @@ model_bim = {
                     {
                         "name": "Total Field Crop Production (Tonnes)",
                         "expression": "SUM('fact_crop_production'[production_tonnes])",
-                        "formatString": "#,##0.0,, \" M Tonnes\""
+                        "formatString": "#,##0"
                     },
                     {
                         "name": "Total Coconut Production (Nuts)",
                         "expression": "SUM('fact_crop_production'[production_coconut_nuts])",
-                        "formatString": "#,##0.0,,,\" B Nuts\""
+                        "formatString": "#,##0"
                     },
                     {
                         "name": "Total Weather Observations",
@@ -266,12 +266,12 @@ model_bim = {
                     {
                         "name": "Cultivated Area (Hectares)",
                         "expression": "SUM('fact_crop_production'[area_hectares])",
-                        "formatString": "#,##0 \"Ha\""
+                        "formatString": "#,##0"
                     },
                     {
                         "name": "Average Field Crop Yield (Tonnes/Ha)",
                         "expression": "DIVIDE(SUM('fact_crop_production'[production_tonnes]), CALCULATE(SUM('fact_crop_production'[area_hectares]), 'fact_crop_production'[production_unit] = \"Tonnes\"), BLANK())",
-                        "formatString": "0.00 \"T/Ha\""
+                        "formatString": "0.00"
                     },
                     {
                         "name": "Reported Crop Diversity",
@@ -286,22 +286,22 @@ model_bim = {
                     {
                         "name": "National Mean Temperature (C)",
                         "expression": "AVERAGE('fact_weather_trends'[national_avg_temperature])",
-                        "formatString": "0.0 \"°C\""
+                        "formatString": "0.0"
                     },
                     {
                         "name": "Record Coldest Temperature",
                         "expression": "-34.62",
-                        "formatString": "0.00 \"°C\""
+                        "formatString": "0.00"
                     },
                     {
                         "name": "Record Warmest Temperature",
                         "expression": "43.52",
-                        "formatString": "0.00 \"°C\""
+                        "formatString": "0.00"
                     },
                     {
                         "name": "National Mean Daily Rainfall (mm)",
                         "expression": "AVERAGE('fact_weather_trends'[national_avg_daily_rainfall])",
-                        "formatString": "0.00 \"mm\""
+                        "formatString": "0.00"
                     },
                     {
                         "name": "Sub-Zero Frost Observations",

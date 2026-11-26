@@ -1,7 +1,7 @@
 location_key,state_name,district_name,market_name,location_type,latitude,longitude,region
-557f9b3f-e8ae-4867-ae32-8fd0d26cb235,Andaman And Nicobar,North and Middle Andaman,Diglipur Vegetable Market (Subhashgram),MARKET,20.5937,78.9629,North-Eastern
+e8179045-530b-4578-9b80-de1877b7eb77,Andaman And Nicobar,North and Middle Andaman,Diglipur Vegetable Market (Subhashgram),MARKET,20.5937,78.9629,North-Eastern
 4a82e673-50a3-402e-bbf0-0022972a01a7,Andaman and Nicobar Islands,Nicobars,All Markets,DISTRICT,11.7401,92.6586,North-Eastern
-917d9358-b72e-450c-ab34-b25b072394e3,Andhra Pradesh,Alluri Sitharama Raju,Araku Valley APMC,MARKET,15.9129,79.74,Southern
+a30eb015-aa05-44df-8f4b-27d8c6c82223,Andhra Pradesh,Alluri Sitharama Raju,Araku Valley APMC,MARKET,15.9129,79.74,Southern
 4182e030-b30f-4d0c-bc9b-206b8a9a238b,Arunachal Pradesh,Anjaw,All Markets,DISTRICT,28.218,94.7278,North-Eastern
 27369ac8-3cd8-47d3-bf0a-3aaf3ae7f505,Assam,Baksa,Balugaon APMC,DISTRICT,26.2006,92.9376,North-Eastern
 adca6bbb-241a-466e-94da-a384a7af32c0,Bihar,Araria,Arwal APMC,DISTRICT,25.0961,85.3131,Eastern
@@ -17,13 +17,13 @@ ba3bf0a3-21db-4cd7-b545-777922eb3634,Goa,North Goa,Mapusa APMC,DISTRICT,15.2993,
 f4bcf616-71f3-441a-a803-4787917ae50e,Karnataka,Bagalkot,Bagalkot APMC,DISTRICT,15.3173,75.7139,Southern
 1e21f0af-f0a0-4b4f-b636-0dfa00148640,Kerala,Alappuzha,Alappuzha Market,DISTRICT,10.8505,76.2711,Southern
 31c40f7a-771b-4f40-acce-f5bf5b784c4d,Madhya Pradesh,Agar Malwa,Agar(F&V) APMC,DISTRICT,22.9734,78.6569,Central
-f0b79d46-2495-42d9-8ebe-23fad89039f6,Maharashtra,Ahilyanagar,APMC Ahilyanagar,MARKET,19.7515,75.7139,Western
+11081da8-f6d5-41c9-b669-147f3fdfc80e,Maharashtra,Ahilyanagar,APMC Ahilyanagar,MARKET,19.7515,75.7139,Western
 4189298f-4188-4067-bda0-de9242cf991b,Manipur,Bishnupur,Bishenpur APMC,DISTRICT,24.6637,93.9063,North-Eastern
 58af5b4c-1592-402c-88d7-b3c4897a48eb,Meghalaya,East Garo Hills,Mawiong Regulated Market APMC,DISTRICT,25.467,91.3662,North-Eastern
 379aba6e-9b63-4bc0-9642-1cbfcb95d7b0,Mizoram,Aizawl,All Markets,DISTRICT,23.1645,92.9376,North-Eastern
 7aa0e81e-8301-4427-94c8-4456850f5c20,Nagaland,Dimapur,Dimapur APMC,DISTRICT,26.1584,94.5624,North-Eastern
-f842c58b-ec6c-4c89-8ece-d72600783ec6,Nct Of Delhi,Delhi,APMC Azadpur,MARKET,28.7041,77.1025,North-Eastern
-69aeb395-7233-4326-87af-077392659e1f,Odisha,Angul,Angul APMC,MARKET,20.9517,85.0985,Eastern
+4b16f405-20eb-4385-8299-162d4e23509d,Nct Of Delhi,Delhi,APMC Azadpur,MARKET,28.7041,77.1025,North-Eastern
+4b6eaf3a-54d4-46d7-bc41-01795d927323,Odisha,Angul,Angul APMC,MARKET,20.9517,85.0985,Eastern
 5d846d2e-c09d-48bf-94c8-fd9d09f4bdcc,Puducherry,Karaikal,Thattanchavady APMC,DISTRICT,11.9416,79.8083,Southern
 9e27cca2-7424-45c0-96b4-5a4d1a9017f2,Punjab,Amritsar,Amritsar(Amritsar Mewa Mandi) APMC,DISTRICT,31.1471,75.3412,Northern
 3b17dc4d-bf3d-4343-bb2b-a1d110a243e0,Rajasthan,Ajmer,Ajmer(F&V) APMC,DISTRICT,27.0238,74.2179,Western

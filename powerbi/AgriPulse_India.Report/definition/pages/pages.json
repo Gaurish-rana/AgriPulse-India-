@@ -1,10 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.1.0/schema.json",
   "pageOrder": [
-    "Section_01_Overview",
-    "Section_02_Mandi",
-    "Section_03_Crop",
-    "Section_04_Weather"
+    "Section_01_Overview"
   ],
   "activePageName": "Section_01_Overview"
 }

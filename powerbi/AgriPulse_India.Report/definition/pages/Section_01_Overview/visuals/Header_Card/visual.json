@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "Header_Card",
   "position": {
-    "x": 19.834710743801654,
-    "y": 14.87603305785124,
+    "x": 365.57911908646,
+    "y": 0,
     "z": 0,
-    "height": 80,
-    "width": 1469.4214876033059,
+    "height": 107.91190864600327,
+    "width": 1468.9233278955953,
     "tabOrder": 2000
   },
   "visual": {
@@ -19,18 +19,70 @@
               {
                 "textRuns": [
                   {
-                    "value": "AgriPulse India — Agricultural Big Data Analytics Platform (Executive Overview)",
+                    "value": "AgriPulse India — Agricultural Big Data Analytics Platform",
                     "textStyle": {
                       "fontWeight": "bold",
-                      "fontFamily": "Segoe UI Semibold",
-                      "fontSize": "28pt",
+                      "fontSize": "36pt",
                       "color": "#173f35"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "center"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Executive Overview: Market Wholesale Prices, Historical Crop Yields & NASA Satellite Meteorology",
+                    "textStyle": {
+                      "fontSize": "18pt",
+                      "color": "#556b60"
                     }
                   }
                 ],
                 "horizontalTextAlignment": "center"
               }
             ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "lockAspect": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
           }
         }
       ]

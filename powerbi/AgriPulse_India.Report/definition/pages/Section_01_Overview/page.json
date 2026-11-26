@@ -4,7 +4,7 @@
   "displayName": "01 - Agriculture Overview",
   "displayOption": "FitToPage",
   "height": 1350,
-  "width": 1500,
+  "width": 2200,
   "objects": {
     "outspacePane": [
       {
@@ -13,6 +13,30 @@
             "expr": {
               "Literal": {
                 "Value": "194L"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F3FAF3'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
               }
             }
           }

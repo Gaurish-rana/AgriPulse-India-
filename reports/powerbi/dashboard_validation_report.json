@@ -1,6 +1,6 @@
 {
   "report_name": "AgriPulse India \u2014 Power BI Dashboard Validation Report",
-  "timestamp_utc": "2026-11-26T08:32:28.762789+00:00",
+  "timestamp_utc": "2026-11-26T09:48:59.505538+00:00",
   "clickhouse_connection": {
     "status": "CONNECTED",
     "host": "localhost",
@@ -40,8 +40,8 @@
       "page_name": "01 - Agriculture Overview",
       "status": "DESIGNED_AND_COMPILED",
       "kpis_validated": {
-        "total_mandi_records": 53273,
-        "total_commodities": 284,
+        "total_mandi_records": 54149,
+        "total_commodities": 286,
         "states_covered": 33,
         "field_crop_production_tonnes": 11194487551.1,
         "total_weather_observations": 7121520
@@ -58,11 +58,11 @@
       "page_name": "02 - Mandi Price Analytics",
       "status": "DESIGNED_AND_COMPILED",
       "kpis_validated": {
-        "avg_modal_price_inr_quintal": 5444.08,
+        "avg_modal_price_inr_quintal": 5435.15,
         "min_price_inr_quintal": 0.01,
         "max_price_inr_quintal": 380000.0,
-        "avg_price_spread_inr_quintal": 876.39,
-        "active_markets": 2346
+        "avg_price_spread_inr_quintal": 877.88,
+        "active_markets": 2351
       },
       "visuals_configured": [
         "KPI Ribbon (Price extremes, averages, active trading centers)",

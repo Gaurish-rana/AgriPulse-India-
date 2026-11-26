@@ -1,366 +1,368 @@
 commodity_key,commodity_name,commodity_group,variety_name,grade,standard_unit
-13de8e30-1dde-4e57-adeb-56fa0ed7be57,Absinthe,Mandi Wholesale,Organic,FAQ,Quintal
-fff76935-c106-4b03-9232-39d314e6800a,Ajwan,Mandi Wholesale,Ajwan,FAQ,Quintal
-6c64bb26-2c96-45f3-8ebf-389767c94922,Alasande Gram,Mandi Wholesale,Alasande Gram,Local,Quintal
-e0b92600-040d-4f94-9ff6-0ebd021cda1a,Almond(Badam),Mandi Wholesale,Other,Local,Quintal
-a64db86d-752f-4d87-8f84-334045a5c996,Alsandikai,Mandi Wholesale,Alsandikai,Local,Quintal
-2ccc3680-633a-497d-9bc7-64954a61032a,Amaranthus,Mandi Wholesale,Amaranth Greens-Organic,FAQ,Quintal
-4ce33b1c-19b5-4f28-9a03-2c791ae76b2b,Amla(Nelli Kai),Mandi Wholesale,Amla,FAQ,Quintal
-b4e51225-d15d-4111-bbe5-cdc9bb391d8a,Amranthas Red,Mandi Wholesale,Chawli Lal,Grade A,Quintal
-e8c0a8ac-6ce5-4502-b6c5-e40e509d50fc,Anthorium,Mandi Wholesale,Anthorium,FAQ,Quintal
+c593e89c-31a2-43dd-9f1a-d0f6283eb47d,Absinthe,Mandi Wholesale,Organic,FAQ,Quintal
+c1e14050-0907-4b95-9a29-467aa3140b00,Ajwan,Mandi Wholesale,Ajwan,FAQ,Quintal
+d5884330-5052-4df3-bd1a-d8b0433948b5,Alasande Gram,Mandi Wholesale,Alasande Gram,Local,Quintal
+0617feee-b015-4fd6-a07e-3aec95df4746,Almond(Badam),Mandi Wholesale,Other,Local,Quintal
+fb1e2a5e-4c70-4cd0-bdc2-868cde0fd5fa,Alsandikai,Mandi Wholesale,Alsandikai,Local,Quintal
+3407ee8c-4d26-4466-95f3-4496cb89d03d,Amaranthus,Mandi Wholesale,Amaranth Greens-Organic,FAQ,Quintal
+3702b19a-e923-49ba-babe-1f632cc860f3,Amla(Nelli Kai),Mandi Wholesale,Amla,FAQ,Quintal
+bff7dcdf-df70-4876-99b3-be5645ac200a,Amranthas Red,Mandi Wholesale,Chawli Lal,Grade A,Quintal
+dcc2a5c0-1570-41cc-842b-c89f9b403ef5,Anthorium,Mandi Wholesale,Anthorium,FAQ,Quintal
 f1a168ac-74bd-43b0-834e-a6858194fc1c,Apple,Field Crop,All,Standard,Tonnes
 29a1cd0c-d4ec-424e-9cdb-22248e32d23c,Arcanut (Processed),Field Crop,All,Standard,Tonnes
 f4153684-7393-4abc-bc19-23d8b93e6ab4,Arecanut,Field Crop,All,Standard,Tonnes
-4f95ed2c-1191-46a0-a5cc-5f0469e934c1,Arecanut(Betelnut/Supari),Mandi Wholesale,Arecanut-Husk,Local,Quintal
+fe1587a6-358a-4898-a802-b5c4309e9db0,Arecanut(Betelnut/Supari),Mandi Wholesale,Arecanut-Husk,Local,Quintal
 a24972c9-4b5f-47dc-9130-7bb9b0fec739,Arhar/Tur,Field Crop,All,Standard,Tonnes
-c9d1e260-bb8a-4737-8aff-cfdc70ca5b83,Asalia,Mandi Wholesale,Asalia,FAQ,Quintal
-f8e126af-fa2d-42cc-924d-cc8422166426,Asgand,Mandi Wholesale,Asafoetida leaf,FAQ,Quintal
+1c3f13b7-125e-46e9-b8f2-80ba0ebe7bc0,Asalia,Mandi Wholesale,Asalia,FAQ,Quintal
+3307d9f8-0ae4-47da-9d07-c23515d64674,Asgand,Mandi Wholesale,Asafoetida leaf,FAQ,Quintal
 165882eb-149d-4fcc-82bd-fea2c926ab1b,Ash Gourd,Field Crop,All,Standard,Tonnes
-bcd25559-99a5-45de-b4a0-3ca69a672d39,Ashgourd,Mandi Wholesale,Ashgourd,FAQ,Quintal
-a2df9d4e-3b17-416f-af38-a32cce323278,Ashwagandha,Mandi Wholesale,Ashwagandha,FAQ,Quintal
-bbdab6c9-7871-4203-a0b3-59e1a3671082,Astera,Mandi Wholesale,Other,FAQ,Quintal
+76b63f43-83bc-4fc7-a7d6-8c7f4c707cbd,Ashgourd,Mandi Wholesale,Ashgourd,FAQ,Quintal
+02832c0d-359f-465e-82b0-27bbc69a54cc,Ashwagandha,Mandi Wholesale,Ashwagandha,FAQ,Quintal
+f3400fa4-5e24-4790-a450-04325c39b193,Astera,Mandi Wholesale,Other,FAQ,Quintal
 6fb6c9b6-f722-4040-a8da-bfc9f45f1f26,Atcanut (Raw),Field Crop,All,Standard,Tonnes
-e36b1fbc-4e53-4d57-b1e9-149eab8cd745,Avare Dal,Mandi Wholesale,Avare (Whole),Medium,Quintal
-123d17bf-ab82-49a4-8d59-d169404da13a,BOP,Mandi Wholesale,Other,FAQ,Quintal
-315bdac2-2f5c-4341-80ef-514213cc52dd,Baby Corn,Mandi Wholesale,Baby Corn,Grade A,Quintal
+482b28c4-3283-458a-867e-e117b1759c06,Avare Dal,Mandi Wholesale,Avare (Whole),Local,Quintal
+4686f625-4f6b-4cce-ae8e-02163892433b,BOP,Mandi Wholesale,Other,FAQ,Quintal
+48758d66-ee9b-4987-b063-6739fc1e4b47,Baby Corn,Mandi Wholesale,Baby Corn,Grade A,Quintal
 17d4f1e1-d7d5-4844-a688-20604f0f6511,Bajra,Field Crop,All,Standard,Tonnes
-93541594-2a15-42a5-a66b-882457312f93,Bajra(Pearl Millet/Cumbu),Mandi Wholesale,Bold,FAQ,Quintal
+25513fac-1b96-452a-be5c-89be7b7dd756,Bajra(Pearl Millet/Cumbu),Mandi Wholesale,Bold,FAQ,Quintal
 e9a02d7c-9ff5-40b6-8bab-c34d5596d36c,Banana,Field Crop,All,Standard,Tonnes
-416f5fa2-fd89-4fdb-a476-58e79fb5db15,Banana - Green,Mandi Wholesale,Banana - Green,FAQ,Quintal
+a3049cb4-6547-46be-be08-84f85960ee1f,Banana - Green,Mandi Wholesale,Banana - Green,FAQ,Quintal
 6c62403d-7a52-4b08-966a-0d7eb09f1dad,Barley,Field Crop,All,Standard,Tonnes
-a19594ff-b957-4b67-a4bc-fec711ee9e31,Barley(Jau),Mandi Wholesale,Barley,FAQ,Quintal
+af1c874d-be90-4337-9905-4542c0b1e1e9,Barley(Jau),Mandi Wholesale,Barley,FAQ,Quintal
 99943b5b-4e71-4d44-864b-229f65fc8a8b,Bean,Field Crop,All,Standard,Tonnes
-e07ec85a-e9ed-4c89-bef9-64e95b704074,Beans,Mandi Wholesale,Beans (Whole),FAQ,Quintal
+145e78a8-dfaa-4099-82dc-21603e2a505a,Beans,Mandi Wholesale,Beans (Whole),FAQ,Quintal
 329f1472-2ff5-4e80-9be4-7510a0573a22,Beans & Mutter(Vegetable),Field Crop,All,Standard,Tonnes
-4d390463-e866-4eb8-8960-c4af477e01c4,Beaten Rice,Mandi Wholesale,Beaten Rice,FAQ,Quintal
+360a4442-55da-482e-8beb-c4e70423a94e,Beaten Rice,Mandi Wholesale,Beaten Rice,FAQ,Quintal
 d794c184-9330-48c5-847a-a7aeddb6fdf4,Beet Root,Field Crop,All,Standard,Tonnes
-9788e62c-5dcd-42d2-aebb-d875f6cc471d,Beetroot,Mandi Wholesale,Beetroot,FAQ,Quintal
-83e9edcb-581f-40dd-9ee9-41d10fed4421,Bengal Gram Dal(Chana Dal),Mandi Wholesale,Bengal Gram Dal,FAQ,Quintal
-330c6f36-58a0-497f-ae58-cbe20ddd19fa,Bengal Gram(Gram)(Whole),Mandi Wholesale,999,FAQ,Quintal
+ec63ca3f-3c03-4148-bd89-fe00d7072a02,Beetroot,Mandi Wholesale,Beetroot,FAQ,Quintal
+daccf1b0-9efe-4b35-b741-2a3d1b771991,Bengal Gram Dal(Chana Dal),Mandi Wholesale,Bengal Gram Dal,FAQ,Quintal
+59caf941-d2a3-42c8-a8f2-7d21596cc336,Bengal Gram(Gram)(Whole),Mandi Wholesale,999,FAQ,Quintal
 59d076da-032c-4c82-8d2e-9cc8fd5e988a,Ber,Field Crop,All,Standard,Tonnes
-c881cf13-b863-4602-b5ef-6743c70def70,Ber(Zizyphus/Borehannu),Mandi Wholesale,Ber(Zizyphus),Local,Quintal
-56ec3234-6772-433b-bf24-ae6927918f03,Betal Leaves,Mandi Wholesale,Local,FAQ,Quintal
+b836593b-a82a-475b-923f-af612e17e96a,Ber(Zizyphus/Borehannu),Mandi Wholesale,Ber(Zizyphus),Local,Quintal
+5e8f46a3-2b1c-4034-b480-504d728d6565,Betal Leaves,Mandi Wholesale,Local,FAQ,Quintal
 057490bf-d2ff-4b4f-8059-029a8cf8bcaf,Bhindi,Field Crop,All,Standard,Tonnes
-b45abfde-afc0-4c7c-a2f1-95da68589dcb,Bhindi(Ladies Finger),Mandi Wholesale,Bhindi,FAQ,Quintal
-780caaf4-a0cd-48a7-af04-717603a6f0e6,Big Gram,Mandi Wholesale,Other,FAQ,Quintal
+dfab9d73-64ea-4b0f-b922-a6cd125082f5,Bhindi(Ladies Finger),Mandi Wholesale,Bhindi,FAQ,Quintal
+a7422eaa-e0a0-45fe-bba3-444a636406a2,Big Gram,Mandi Wholesale,Other,FAQ,Quintal
 2bca7b31-80a7-4f1e-8acd-27266941bfa1,Bitter Gourd,Field Crop,All,Standard,Tonnes
-8b146545-31ad-4f46-9551-1b4556dee772,Black Gram Dal(Urd Dal),Mandi Wholesale,Black Gram Dal,FAQ,Quintal
-a9c64946-b47c-48a6-b36b-13b20fd6456f,Black Gram(Urd Beans)(Whole),Mandi Wholesale,Black Gram (Whole),FAQ,Quintal
+d9bf6d6f-d878-49c5-b2ae-428abbd400bc,Black Gram Dal(Urd Dal),Mandi Wholesale,Black Gram Dal,FAQ,Quintal
+23de50ef-0ce1-49ca-94be-523e251cb5eb,Black Gram(Urd Beans)(Whole),Mandi Wholesale,Black Gram (Whole),FAQ,Quintal
 4deee35f-4d23-4340-b300-7efe80de710f,Black pepper,Field Crop,All,Standard,Tonnes
 c1a5e41c-46d9-447e-8317-9e8d3252a1cc,Blackgram,Field Crop,All,Standard,Tonnes
-1451f41e-af6a-4c41-a2b9-d76113edb207,Blueberry,Mandi Wholesale,Blueberry,Grade B,Quintal
+35dea4bb-0c0b-43b0-b322-f4b5cf72dfcf,Blueberry,Mandi Wholesale,Blueberry,Grade B,Quintal
 7db1e471-ae59-4064-8d5c-187c7ac62ce1,Bottle Gourd,Field Crop,All,Standard,Tonnes
 d1d617d7-2420-43b8-b25d-6256e5d66d07,Brinjal,Field Crop,All,Standard,Tonnes
-8c7d403b-02dc-4693-84d1-2655dbbf24fd,Broken Rice,Mandi Wholesale,Broken Rice,FAQ,Quintal
-04690c75-d63f-4259-a298-b85a8d8f46d5,Broomstick(Flower Broom),Mandi Wholesale,Local,FAQ,Quintal
-da558185-ae10-4bfc-8935-799ded1080fa,Bunch Beans,Mandi Wholesale,Bunch Beans,Local,Quintal
+54d9a7a4-8115-4ce5-88c3-c6447b784f18,Broken Rice,Mandi Wholesale,Broken Rice,FAQ,Quintal
+63b122d2-eca8-4633-be3b-8ee9dda40a64,Broomstick(Flower Broom),Mandi Wholesale,Local,FAQ,Quintal
+190596e7-8f26-4918-8243-95f5617f5703,Bunch Beans,Mandi Wholesale,Bunch Beans,Local,Quintal
 66add2a2-deb7-47e0-b711-a51e2b3a2f52,Cabbage,Field Crop,All,Standard,Tonnes
-b59372bc-f96a-4f36-b74c-c9d9fb9af6b4,Capsicum,Mandi Wholesale,California Wonder,FAQ,Quintal
+8db663a0-96ad-4a05-8fb5-2e962dba41e7,Capsicum,Mandi Wholesale,California Wonder,FAQ,Quintal
 78026510-f6cc-4dc9-b785-86626bfc8b40,Cardamom,Field Crop,All,Standard,Tonnes
-3c01d74a-4bee-44c0-aab9-e20bd8a59ceb,Carnation,Mandi Wholesale,Other,FAQ,Quintal
+a4e21951-f84c-4f35-889a-4ff07baaa8db,Carnation,Mandi Wholesale,Other,FAQ,Quintal
 57bfd10e-7c02-4439-80a0-370bb5cf9ffe,Carrot,Field Crop,All,Standard,Tonnes
 68c8fb1f-0098-4553-9246-762a1323424f,Cashewnut,Field Crop,All,Standard,Tonnes
 88a20a1c-8e93-43af-a63b-a0ea24510acc,Cashewnut Processed,Field Crop,All,Standard,Tonnes
 301063cf-b294-4be5-abe3-db62ba95277f,Cashewnut Raw,Field Crop,All,Standard,Tonnes
-9044c89a-7c34-470e-8b45-ea0c39495a93,Cashewnuts,Mandi Wholesale,320 Counts,Local,Quintal
-ec891529-d5aa-408e-a83e-a0d5ca135223,Castor Seed,Mandi Wholesale,Caster,FAQ,Quintal
-7e149ba4-5039-4c91-ade3-4ef05a7a10ed,Cauliflower,Mandi Wholesale,African Sarson,FAQ,Quintal
-1f42d6d8-fa0a-4246-9e4e-c5fb3a2c66f1,Chapparad Avare,Mandi Wholesale,Chapparada Avarekai,Local,Quintal
-e94d6b4b-8b2c-4191-ae22-89571dc43b33,Chennangi Dal,Mandi Wholesale,Chennangi Dal,Medium,Quintal
-7c98096a-c0f4-4c3f-9162-3609d8d59dba,Chiaseeds,Mandi Wholesale,Chiaseeds,FAQ,Quintal
-6eaa968b-62ef-4ae0-a59b-5c7161c5267e,Chicory(Chikori/Kasni),Mandi Wholesale,Chikori,Local,Quintal
-9e4e4f6c-c998-487a-b22f-5ea96b9d8e14,Chikoos(Sapota),Mandi Wholesale,Other,Grade A,Quintal
-28357694-f882-43c1-9bf8-24c378e6e781,Chili Red,Mandi Wholesale,Bold,FAQ,Quintal
-6e13ae62-6972-47d6-9080-f892e3c879d2,Chilly Capsicum,Mandi Wholesale,Chilly Capsicum,Grade B,Quintal
-5b34f425-fbf8-46a1-8865-09ee97643dda,Chow Chow,Mandi Wholesale,Chow Chow,FAQ,Quintal
-5868edd0-5777-472f-bfd2-c0571eeed5f8,Chrysanthemum(Loose),Mandi Wholesale,Chysanthemum(Loose),FAQ,Quintal
-fd7b5178-02f7-49e3-ade1-56291efbbad7,Cinamon(Dalchini),Mandi Wholesale,Other,Local,Quintal
+4cb2dc53-284a-40c1-8673-543dbf681637,Cashewnuts,Mandi Wholesale,320 Counts,Local,Quintal
+b15e5225-5376-4c37-9697-de9d6ff75c34,Castor Seed,Mandi Wholesale,Caster,FAQ,Quintal
+92c733ef-5891-4a4e-b57f-08a5636c714c,Cauliflower,Mandi Wholesale,African Sarson,FAQ,Quintal
+1db8ea73-7393-4d9a-a5e7-57888965abf6,Chapparad Avare,Mandi Wholesale,Chapparada Avarekai,Local,Quintal
+a406c9f0-27aa-4815-84bb-e758baad9c35,Chennangi Dal,Mandi Wholesale,Chennangi Dal,Medium,Quintal
+48370991-852d-4b88-b1ed-5f4d25aa0f42,Chiaseeds,Mandi Wholesale,Chiaseeds,FAQ,Quintal
+e6a6dbf5-3306-4f51-ae56-46ed577632af,Chicory(Chikori/Kasni),Mandi Wholesale,Chikori,Local,Quintal
+5ded1ca6-d8be-4a6c-9185-080d8e309b15,Chikoos(Sapota),Mandi Wholesale,Other,Grade A,Quintal
+792921fc-0083-4aec-bda3-0ebfe1bc104b,Chili Red,Mandi Wholesale,Bold,FAQ,Quintal
+1acda567-07e3-4024-af19-f3e2d514907e,Chilly Capsicum,Mandi Wholesale,Chilly Capsicum,Grade B,Quintal
+a950745c-0ea5-4c03-b3f4-2440facbb624,Chow Chow,Mandi Wholesale,Chow Chow,FAQ,Quintal
+a8d4c2d0-b4be-41b7-97c8-b72cfbe95872,Chrysanthemum(Loose),Mandi Wholesale,Chysanthemum(Loose),FAQ,Quintal
+51c69b68-6333-4984-9aa8-a07802be093e,Cinamon(Dalchini),Mandi Wholesale,Other,Local,Quintal
 4a0ee608-a079-4ef4-9ae6-b4c042fc4b78,Citrus Fruit,Field Crop,All,Standard,Tonnes
-744f2316-7c8f-4294-baad-d22efe3f22b6,Cluster beans,Mandi Wholesale,Cluster Beans,FAQ,Quintal
-13b68f11-22c2-42db-b97e-a6712f907d8e,Cock,Mandi Wholesale,Boiler/Firm(White),FAQ,Quintal
-887f587e-a253-4e36-887d-225acfb53e1d,Cocoa,Mandi Wholesale,Cocoa,Local,Quintal
+ea8edcbb-81c1-46f5-967f-e1487ba21f3b,Cluster beans,Mandi Wholesale,Cluster Beans,FAQ,Quintal
+98ba1471-286e-4516-a11e-03018de3de4e,Cock,Mandi Wholesale,Boiler/Firm(White),FAQ,Quintal
+f8952676-2062-4e47-949a-4b28108a6e44,Cocoa,Mandi Wholesale,Cocoa,Local,Quintal
 05c83a4f-4024-4b60-ad80-75c8ea6da9bf,Coconut,Field Crop,All,Standard,Nuts
-6e49d7b7-f021-48d9-8552-6018f3646dba,Coconut Coir,Mandi Wholesale,Coconut Coir,Local,Quintal
-0e6fded1-199a-417d-8bc5-069603502273,Coconut Oil,Mandi Wholesale,Copra Oil,FAQ,Quintal
-1da845f4-c440-4a2f-9866-708f35003cbf,Coconut Seed,Mandi Wholesale,Coconut Seed,FAQ,Quintal
+0f8cd331-dfbf-4d79-bd5b-908f5349cf77,Coconut Coir,Mandi Wholesale,Coconut Coir,Local,Quintal
+88354f65-91c8-4ac5-a5f7-cc4b64a767a5,Coconut Oil,Mandi Wholesale,Copra Oil,FAQ,Quintal
+b2d3a49a-8d7b-47b7-a234-fceb8b9ef9ba,Coconut Seed,Mandi Wholesale,Coconut Seed,FAQ,Quintal
 fea1c6ae-e91b-4037-9a9c-d47f72b3291e,Coffee,Field Crop,All,Standard,Tonnes
-6deeebf8-3e67-4af4-8272-b22dca3c1356,Colacasia,Mandi Wholesale,Arabi,FAQ,Quintal
+e800e9c3-ba7b-4e2b-b74e-c3fbf7c61485,Colacasia,Mandi Wholesale,Arabi,FAQ,Quintal
 3926483c-b7dd-4c8d-aacf-0ac31a2357ec,Colocosia,Field Crop,All,Standard,Tonnes
 01eb8046-b3b6-47c3-823a-991cc3b8d5f6,Cond-spcs other,Field Crop,All,Standard,Tonnes
-5db2999e-ccc3-4ba8-b964-84a287e78b66,Copra,Mandi Wholesale,Copra,FAQ,Quintal
+22b95c32-f282-4c3d-81ec-9bc43c3d42e4,Copra,Mandi Wholesale,Copra,FAQ,Quintal
 61c08561-6b56-42a9-a46e-88dd7b7eb011,Coriander,Field Crop,All,Standard,Tonnes
-bea5b5f1-ecfc-4f64-b115-4de7ccf4198a,Coriander(Leaves),Mandi Wholesale,Coriander,FAQ,Quintal
-f4a71e9c-057b-4bd1-ac98-af0f415ae162,Corriander seed,Mandi Wholesale,"A-1, Green",FAQ,Quintal
-f7814063-1260-4592-9bab-7ca53f0fac29,Cotton,Mandi Wholesale,170-C2 (Ginned),FAQ,Quintal
-3c1c1f4a-611d-45d9-af33-04e4431e47c4,Cotton Seed,Mandi Wholesale,Cotton Seed,Grade Range-1,Quintal
+279b7467-5873-45fa-8463-cd6ca1fcb906,Coriander(Leaves),Mandi Wholesale,Coriander,FAQ,Quintal
+8f09c4b0-e5b9-4b70-aa91-262523552a51,Corriander seed,Mandi Wholesale,"A-1, Green",FAQ,Quintal
+cacf48d0-7cda-4264-bd91-294e63f76e8f,Cotton,Mandi Wholesale,170-C2 (Ginned),FAQ,Quintal
+e0d0b384-d587-47d9-a53e-8955a3002ac1,Cotton Seed,Mandi Wholesale,Cotton Seed,Grade Range-1,Quintal
 a515793c-3c06-4ae0-b720-8b44868e97ec,Cotton(lint),Field Crop,All,Standard,Tonnes
 27fe560e-2dbe-4057-8d52-ab3e87cb47be,Cowpea(Lobia),Field Crop,All,Standard,Tonnes
-ee56ec18-c656-41bd-b1e3-6396f3bf2311,Cowpea(Lobia/Karamani),Mandi Wholesale,Cowpea (Whole),FAQ,Quintal
-f840aded-0f21-40f8-b2f0-1ebcdeff3e8f,Cowpea(Veg),Mandi Wholesale,Bean Barbati,FAQ,Quintal
-245feb0f-8a20-4238-8c7f-b8f69a7b1376,Cucumbar(Kheera),Mandi Wholesale,Cucumbar,FAQ,Quintal
+b909fd99-e485-46cd-85e6-3e3f40ee0f8d,Cowpea(Lobia/Karamani),Mandi Wholesale,Cowpea (Whole),FAQ,Quintal
+a510ec93-9467-44e9-a8a2-4820bddc684c,Cowpea(Veg),Mandi Wholesale,Bean Barbati,FAQ,Quintal
+cdb67bc4-b2be-4dc5-811e-e3c35643e108,Cucumbar(Kheera),Mandi Wholesale,Cucumbar,FAQ,Quintal
 36b4b163-e9dc-41cb-b088-b244202b8213,Cucumber,Field Crop,All,Standard,Tonnes
-fe02a931-e655-43d6-a14b-7b43f22b0fc2,Cummin Seed(Jeera),Mandi Wholesale,Bold,FAQ,Quintal
-e57cd2be-44a5-4de1-8680-93dd05dc2515,Custard Apple(Sharifa),Mandi Wholesale,Custard Apple(Sharifa),Grade A,Quintal
-f2a5cec8-d3d2-49be-b97a-e4c6b8be6169,Delha,Mandi Wholesale,Delha,FAQ,Quintal
-f21df937-596f-4de1-b14a-fb6b4c6df7a2,Dhaincha,Mandi Wholesale,Other,FAQ,Quintal
+1d034f7c-1256-4214-955c-007f46b717b6,Cummin Seed(Jeera),Mandi Wholesale,Bold,FAQ,Quintal
+54f63784-a11c-4ea9-a081-aa40a0c044e6,Custard Apple(Sharifa),Mandi Wholesale,Custard Apple(Sharifa),Grade A,Quintal
+e58c4e34-84af-4d36-914f-94d2fcc174ff,Delha,Mandi Wholesale,Delha,FAQ,Quintal
+02d50f5e-8e38-4618-8f78-86761c9db3cb,Dhaincha,Mandi Wholesale,Other,FAQ,Quintal
 65c2dce5-3d2f-4f2c-a63b-5959ae5a4ed5,Drum Stick,Field Crop,All,Standard,Tonnes
-216e66fd-0776-49e7-871a-e310ff9e3950,Drumstick,Mandi Wholesale,Drumstick,FAQ,Quintal
-a2ff23fc-3960-4bea-bc6c-b2dde364879a,Dry Chillies,Mandi Wholesale,1st Sort,FAQ,Quintal
-324ec62d-f01e-4a83-acbb-738de4aa08ba,Dry Fodder,Mandi Wholesale,Dry Fodder,Local,Quintal
-ed1129ba-5461-4513-a03a-e60d6b279c55,Dry Grapes,Mandi Wholesale,Dry Grapes,Local,Quintal
+45abd2b4-cf0e-4979-9f06-fe6670350cb4,Drumstick,Mandi Wholesale,Drumstick,FAQ,Quintal
+34f4cd39-7e6c-417d-97f4-97313e205010,Dry Chillies,Mandi Wholesale,1st Sort,FAQ,Quintal
+c5508eb5-df54-4e27-aec3-d69aa816f49f,Dry Fodder,Mandi Wholesale,Dry Fodder,Local,Quintal
+672ae89f-f5d9-4c0e-b2ff-3cc0b5b744a1,Dry Grapes,Mandi Wholesale,Dry Grapes,Local,Quintal
 efd0af6a-152b-4763-b9ad-50aec79fc21a,Dry ginger,Field Crop,All,Standard,Tonnes
-d2703a1c-d13f-41cd-b281-38165dfe1f3d,Duster Beans,Mandi Wholesale,Other,FAQ,Quintal
-9618d607-656e-4cbf-b2b1-c2fa6bcc2d57,Egg,Mandi Wholesale,Egg,Grade Range-1,Quintal
-a1dd61ee-378e-4143-ad23-00a9354decbb,Elephant Yam(Suran)/Amorphophallus,Mandi Wholesale,Amorphophallus,FAQ,Quintal
-0c37cd57-7146-4a55-abf1-ae48f97cdd8b,Field Bean(Anumulu),Mandi Wholesale,Field Bean(Anumulu),Grade A,Quintal
-4f0293c0-b82d-40d6-bc58-2479e918ed70,Field Pea,Mandi Wholesale,Field Pea,FAQ,Quintal
-3ccb059b-8449-4758-b0fe-da5ea72b75d1,Fig(Anjura/Anjeer),Mandi Wholesale,Anjura,Local,Quintal
-4795337d-6a7d-4998-bd20-392736eeb3cf,Firewood,Mandi Wholesale,Firewood,FAQ,Quintal
-a830addd-4b2e-4f7e-bc47-4719fb3e1077,Fish,Mandi Wholesale,Fish,Local,Quintal
-15186243-2b40-4adc-9a20-d9d903edf8b0,Foxtail Millet(Navane),Mandi Wholesale,Navane Hybrid,Local,Quintal
-742f8d6a-3314-4f4a-b9f2-a37d4e849d23,French Beans(Frasbean),Mandi Wholesale,French Beans (Frasbean),FAQ,Quintal
-c6b973b9-26b9-4425-9d76-9514eb4cbe86,Galgal(Lemon),Mandi Wholesale,Galgal(Lemon),FAQ,Quintal
+663f7106-20d8-4f48-aa4e-4a8683cb8a19,Duster Beans,Mandi Wholesale,Other,FAQ,Quintal
+5096869c-0b73-45a9-9166-ddeb77d7a469,Egg,Mandi Wholesale,Egg,Grade Range-1,Quintal
+5536cdfc-80db-49bd-bb55-8b860d2efa00,Elephant Yam(Suran)/Amorphophallus,Mandi Wholesale,Amorphophallus,FAQ,Quintal
+42ddcfe1-8e73-4885-a31e-9f8a877f8508,Field Bean(Anumulu),Mandi Wholesale,Field Bean(Anumulu),Grade A,Quintal
+735b7e40-a35b-4c85-b618-2e88e4af18f9,Field Pea,Mandi Wholesale,Field Pea,FAQ,Quintal
+ef199960-db98-4530-8745-9bff5f764bff,Fig(Anjura/Anjeer),Mandi Wholesale,Anjura,Local,Quintal
+ab8f042c-e6d5-4986-a79a-9e9e3c3fdd59,Firewood,Mandi Wholesale,Firewood,FAQ,Quintal
+20f44cc2-7415-49b5-99f3-3bf01a984438,Fish,Mandi Wholesale,Fish,Local,Quintal
+72d38a8b-a332-4a55-baa7-eeee5c6d8a9f,Foxtail Millet(Navane),Mandi Wholesale,Navane Hybrid,Local,Quintal
+56494ec7-273b-4230-a259-6d968892e48d,French Beans(Frasbean),Mandi Wholesale,French Beans (Frasbean),FAQ,Quintal
+28824bab-6fa0-4139-9edb-be8862498400,Galgal(Lemon),Mandi Wholesale,Galgal(Lemon),FAQ,Quintal
 adc1e0e7-629e-4777-a63e-6248a8eed817,Garlic,Field Crop,All,Standard,Tonnes
-97b4279b-c32e-49ed-8ebf-0f18c365f713,Ghee,Mandi Wholesale,Other,Grade Range-1,Quintal
+111a22f6-71fa-4bdb-80be-b541140f2f36,Ghee,Mandi Wholesale,Other,Grade Range-1,Quintal
 d3de7761-5a24-4021-aacd-1149ac58d6d1,Ginger,Field Crop,All,Standard,Tonnes
-7e9f1000-3ba1-4ffc-8c98-32017ba07a51,Ginger(Dry),Mandi Wholesale,Big/Thick,FAQ,Quintal
-826768d5-eac0-4755-aad3-2c817abedbf1,Ginger(Green),Mandi Wholesale,Green Ginger,FAQ,Quintal
-dc541026-4875-4391-b139-7173e20dfaef,Goat,Mandi Wholesale,Goat,Grade Range-1,Quintal
+e380227b-33b1-47cd-b914-1656a5e16c30,Ginger(Dry),Mandi Wholesale,Big/Thick,FAQ,Quintal
+4caea740-522b-4454-8bee-108a4a439871,Ginger(Green),Mandi Wholesale,Green Ginger,FAQ,Quintal
+14b25a78-418c-48b1-9c3c-d7e1d3816e21,Goat,Mandi Wholesale,Goat,Grade Range-1,Quintal
 57bfbd0c-dcc8-4616-b88a-c58839c3663c,Gram,Field Crop,All,Standard,Tonnes
-5c557fbe-0d8a-45ef-99d8-42243a60ec80,Gram Raw(Chholia),Mandi Wholesale,Gram Raw(Chholia),Local,Quintal
+45208686-b34a-4254-960a-2a03bc482672,Gram Raw(Chholia),Mandi Wholesale,Gram Raw(Chholia),Local,Quintal
 17b4cdc9-d47c-4dd9-a4d8-2caa4109c8b9,Grapes,Field Crop,All,Standard,Tonnes
-7edf32b0-2497-47b5-b4f9-e77621198fe4,Green Avare(W),Mandi Wholesale,Green Avare (W),FAQ,Quintal
-2857907d-97ab-4605-a22f-fa03eb2b8b23,Green Chilli,Mandi Wholesale,Green Chilly,FAQ,Quintal
-784f2392-90a1-4dba-8e30-a9d230394ce4,Green Fodder,Mandi Wholesale,Green Fodder,Local,Quintal
-2653b723-0166-47c2-add6-2c9e5992c806,Green Gram Dal(Moong Dal),Mandi Wholesale,Green,FAQ,Quintal
-06822e77-06c5-4c9d-ab87-85a41405e74d,Green Gram(Moong)(Whole),Mandi Wholesale,Green (Whole),FAQ,Quintal
-a07c313a-6d20-4f2e-a609-4a42762e6cef,Green Peas,Mandi Wholesale,Gemin Peas Dal,FAQ,Quintal
-6f0f4699-6ffe-4d8d-8c40-20a5f1994e14,Ground Nut Seed,Mandi Wholesale,Ground Nut Seed,FAQ,Quintal
+2193df9c-68dd-4951-8970-d25e47693e05,Green Avare(W),Mandi Wholesale,Green Avare (W),FAQ,Quintal
+73b00349-5979-466e-a2f0-8484b7cc8f11,Green Chilli,Mandi Wholesale,Green Chilly,FAQ,Quintal
+f6f9e93d-459f-41eb-83ae-a926075e17d6,Green Fodder,Mandi Wholesale,Green Fodder,Local,Quintal
+88246073-a00b-40f5-b99a-51043f64bdb8,Green Gram Dal(Moong Dal),Mandi Wholesale,Green,FAQ,Quintal
+a45b985c-c220-43c2-9210-6db5e098b3a6,Green Gram(Moong)(Whole),Mandi Wholesale,Green (Whole),FAQ,Quintal
+eef79e6c-e429-4a8f-86b1-6f118522c217,Green Peas,Mandi Wholesale,Gemin Peas Dal,FAQ,Quintal
+7438b47f-30a0-4ca2-a6d3-d9a6ec2acc93,Ground Nut Seed,Mandi Wholesale,Ground Nut Seed,FAQ,Quintal
 c0993518-e07a-470f-bbe3-dcf3e4eac8c8,Groundnut,Field Crop,All,Standard,Tonnes
-cc0e46c6-fb02-4439-b97d-80ebba0394ea,Groundnut pods(raw),Mandi Wholesale,Groundnut pods (raw),FAQ,Quintal
-67d723f2-daff-4c63-b45e-a3cb51f961d7,Groundnut(Split),Mandi Wholesale,Groundnut(Split),FAQ,Quintal
-6d8f24b6-1439-43c8-8ca7-95991bf66943,Guar,Mandi Wholesale,Guaar,FAQ,Quintal
-2142ff5e-ef67-4472-9dd6-80a74aee2ea9,Guar Seed(Cluster Beans Seed),Mandi Wholesale,Other,FAQ,Quintal
+abf84a96-f2a1-42e9-ad77-6c9d5bce6197,Groundnut pods(raw),Mandi Wholesale,Groundnut pods (raw),FAQ,Quintal
+4d9650ac-091b-4375-b4cf-9d31e1b9bf98,Groundnut(Split),Mandi Wholesale,Groundnut(Split),FAQ,Quintal
+6046b4f0-5f4b-4839-9435-5c23f803f02e,Guar,Mandi Wholesale,Guaar,FAQ,Quintal
+2d949bce-ee64-4521-8320-db6a0e5bc035,Guar Seed(Cluster Beans Seed),Mandi Wholesale,Other,FAQ,Quintal
 79b4302a-1d5a-4899-ae96-6887a151631a,Guar seed,Field Crop,All,Standard,Tonnes
-ad400d0a-21b9-4445-8e25-eb717f13907e,Guava,Mandi Wholesale,Guava,Grade A,Quintal
-da110315-0c97-4a89-8336-e5ced11453d1,Gur(Jaggery),Mandi Wholesale,Achhu,Grade Range-1,Quintal
-84d102da-0cd1-46e6-83b4-56109962133b,Gurellu,Mandi Wholesale,Gurellu,Medium,Quintal
+2a0fe5d3-8e57-4cbd-9213-a25723f34089,Guava,Mandi Wholesale,Guava,Grade A,Quintal
+234a222d-ea7f-4754-bc9b-fc8a02fd918e,Gur(Jaggery),Mandi Wholesale,Achhu,Grade Range-1,Quintal
+980c2762-00b3-42ff-93d8-0f658559817e,Gurellu,Mandi Wholesale,Gurellu,Medium,Quintal
 84d6de0e-4ca9-4f7f-992b-85d5413b0efe,Horse-gram,Field Crop,All,Standard,Tonnes
-17258560-9cd7-4217-9213-73d5d275ee39,Indian Beans(Seam),Mandi Wholesale,Beans or Semi,FAQ,Quintal
-5b491022-ad54-43a0-8c93-96640bafdb48,Indian Colza(Sarson),Mandi Wholesale,Indian Colza(Sarson),FAQ,Quintal
-cce16d17-0e99-45c2-a207-54072bc5d5e6,Isabgul(Psyllium),Mandi Wholesale,Isabgol,FAQ,Quintal
+cf0059a4-d056-4611-b639-1f3a86374227,Indian Beans(Seam),Mandi Wholesale,Beans or Semi,FAQ,Quintal
+97b3a577-94dc-4453-bb7b-5df660fd1519,Indian Colza(Sarson),Mandi Wholesale,Indian Colza(Sarson),FAQ,Quintal
+9ed61b55-2408-40ad-9405-a4c5d404539a,Isabgul(Psyllium),Mandi Wholesale,Isabgol,FAQ,Quintal
 ddba79b9-9a14-4091-a9b3-494effd39ce9,Jack Fruit,Field Crop,All,Standard,Tonnes
-f38e656c-c93d-491b-8c02-1a4b6a6708d7,Jack Fruit(Ripe),Mandi Wholesale,Jack Fruit,Grade A,Quintal
-92a7ce30-12e8-46b4-9a52-7f2c8c817e50,Jaffri,Mandi Wholesale,Jaffri,FAQ,Quintal
-28ba9526-80ec-4114-934c-405a6683eff9,Jamun(Narale Hannu),Mandi Wholesale,Jamun,Local,Quintal
-3e35532e-f4f2-477d-8759-b04bc8bf3f25,Jarbara,Mandi Wholesale,Other,FAQ,Quintal
-e1811c52-96bb-42e4-acb1-ef1cc4398b1f,Jasmine,Mandi Wholesale,Jasmine,Local,Quintal
+75c3be14-da3a-4030-80eb-ede497ee3451,Jack Fruit(Ripe),Mandi Wholesale,Jack Fruit,Grade A,Quintal
+fe434852-b1cf-42bd-85ef-b6c4ff2a7b3f,Jaffri,Mandi Wholesale,Jaffri,FAQ,Quintal
+89257e5d-0061-4bf6-b354-8cace3857a68,Jamun(Narale Hannu),Mandi Wholesale,Jamun,Local,Quintal
+82e0d9e7-c893-4fcf-9805-6b83dcba9db2,Jarbara,Mandi Wholesale,Other,FAQ,Quintal
+527171b5-6202-42cf-9971-4f8a4e69caad,Jasmine,Mandi Wholesale,Jasmine,Local,Quintal
 3382d3d9-bf69-4a84-bfbe-c87d9351ab49,Jobster,Field Crop,All,Standard,Tonnes
 3b854a30-1740-4df4-8855-21d8b365c060,Jowar,Field Crop,All,Standard,Tonnes
-07903c41-0967-4d7e-897a-2f23bc9d55e9,Jowar(Sorghum),Mandi Wholesale,Annigeri,Local,Quintal
+0ca34cd1-0997-4b02-a622-709971a61ab2,Jowar(Sorghum),Mandi Wholesale,Annigeri,Local,Quintal
 cbdadca7-5473-42c9-abf4-e693f5d216d7,Jute,Field Crop,All,Standard,Tonnes
 6b9e98e1-8809-4929-a953-e1df320003d1,Jute & mesta,Field Crop,All,Standard,Tonnes
-a23356f9-c027-4cc7-9604-ef144c837040,Kabuli Chana(Chickpeas-White),Mandi Wholesale,Bitkey,FAQ,Quintal
-9dd2fca0-0d8e-4bb0-9a5d-4eac1a2b4d1c,Kakada,Mandi Wholesale,Kakada,Local,Quintal
+8dfd35cc-afde-403d-8926-38c5ea83e627,Kabuli Chana(Chickpeas-White),Mandi Wholesale,Bitkey,FAQ,Quintal
+9ced9a38-9b2e-49f2-a7ed-b74d4e62d2ad,Kakada,Mandi Wholesale,Kakada,Local,Quintal
 70feb9dd-1b4f-4d6d-ab5d-e994fd8ffa4d,Kapas,Field Crop,All,Standard,Tonnes
-f40b262f-43b0-45b8-891f-f12ffd634bcd,Karbuja(Musk Melon),Mandi Wholesale,Karbhuja,Grade A,Quintal
+b0c7fccc-a7d5-4b2e-a4fa-2edc95a5cbc4,Karbuja(Musk Melon),Mandi Wholesale,Karbhuja,Grade A,Quintal
 741b142d-8e36-422d-b1aa-dadf7437fcdd,Khesari,Field Crop,All,Standard,Tonnes
-0041812b-5203-4c71-a215-a08e8319ebbd,Kinnow,Mandi Wholesale,Kinnow,Grade A,Quintal
-248d9b8e-d654-4335-ba49-396d57f2c9a6,Kiwi Fruit,Mandi Wholesale,Kiwi,Grade B,Quintal
-d1607499-0a5a-406c-a296-e155723c8e08,Knool Khol,Mandi Wholesale,Knool Khol,FAQ,Quintal
-f581067f-8c11-4e25-a292-1508a1c466d9,Kodo Millet(Varagu),Mandi Wholesale,Kondo,FAQ,Quintal
+a9cb54e5-c170-4638-abbc-4c56e49086f0,Kinnow,Mandi Wholesale,Kinnow,Grade A,Quintal
+5318587e-234d-42cf-b550-74bbbeb41000,Kiwi Fruit,Mandi Wholesale,Kiwi,Grade B,Quintal
+9d43329f-648b-4dfe-b1de-e83e976b5b3b,Knool Khol,Mandi Wholesale,Knool Khol,FAQ,Quintal
+0f35abe8-f30f-4d7d-8cc2-40c0abff275e,Kodo Millet(Varagu),Mandi Wholesale,Kondo,FAQ,Quintal
 08e2612b-8136-4be6-ae39-e43b51e3d39b,Korra,Field Crop,All,Standard,Tonnes
-abdbf473-a90c-43fb-b10d-b779ab66fdda,Kulthi(Horse Gram),Mandi Wholesale,Horse gram (Whole),FAQ,Quintal
-b96ffdff-e2e5-4ead-bf97-fb1af12f793f,Kutki,Mandi Wholesale,Kutki,FAQ,Quintal
+dc9275c7-e98b-43ec-a3a3-8cff2d4d6b6b,Kulthi(Horse Gram),Mandi Wholesale,Horse gram (Whole),FAQ,Quintal
+e1da94a4-8765-49e8-933a-4748064d8f2d,Kutki,Mandi Wholesale,Kutki,FAQ,Quintal
 f71a785c-f21e-4ed8-b2f3-11302d3ad40c,Lab-Lab,Field Crop,All,Standard,Tonnes
-d162aa37-b21e-4e31-a220-2a6dbf373961,Ladies Finger,Mandi Wholesale,Ladies Finger,Grade A,Quintal
-0c70a985-278e-4b65-98ac-1f064945a174,Lak(Teora),Mandi Wholesale,Lak (Whole),FAQ,Quintal
-bda736e9-b366-4450-91d0-942bea42f25b,Leafy Vegetable,Mandi Wholesale,Leafy Vegetables,FAQ,Quintal
+6b992182-13d4-44de-8775-1c3a8d1ed6f3,Ladies Finger,Mandi Wholesale,Ladies Finger,Grade A,Quintal
+be4a8c89-dc23-4664-9ef8-272995a7af11,Lak(Teora),Mandi Wholesale,Lak (Whole),FAQ,Quintal
+4c09f3d5-0ee9-4e53-9a64-fbeacb5f6dbc,Leafy Vegetable,Mandi Wholesale,Leafy Vegetables,FAQ,Quintal
 c06da5d7-60ab-4e73-bd09-6ea31a14adc7,Lemon,Field Crop,All,Standard,Tonnes
 8fb88997-9304-4d1d-b62e-b57ccdd05787,Lentil,Field Crop,All,Standard,Tonnes
-123882ee-ea66-42e9-9b12-e6f53918dbb7,Lentil(Masur)(Whole),Mandi Wholesale,Local,FAQ,Quintal
-4f37089b-8e56-4268-92e6-a8d2b0d3d268,Lilly,Mandi Wholesale,Other,FAQ,Quintal
-70943a34-92f3-4aeb-9842-de5b017d06ed,Lime,Mandi Wholesale,Lime,Grade A,Quintal
+e6212afa-6fb1-477f-948b-024d4342774f,Lentil(Masur)(Whole),Mandi Wholesale,Local,FAQ,Quintal
+9f46822b-559c-4149-8a51-df946c65adbb,Lilly,Mandi Wholesale,Other,FAQ,Quintal
+fae5bdc4-6402-4613-a714-dba2946c1266,Lime,Mandi Wholesale,Lime,Grade A,Quintal
 317fcca2-507c-406b-9d94-515ff3c6d8d2,Linseed,Field Crop,All,Standard,Tonnes
-e767467e-eb74-4d52-9024-3cf413fd24e1,Lint,Mandi Wholesale,Jaydhar,Small,Quintal
+98ac37a9-4f38-4c3c-9102-65a403cceec1,Lint,Mandi Wholesale,Jaydhar,Small,Quintal
 47f1df92-b73c-4ed4-b34b-277ea2153a02,Litchi,Field Crop,All,Standard,Tonnes
-4a53903a-a3b9-4589-8c29-afc27f58f84b,Little gourd(Kundru),Mandi Wholesale,Little gourd (Kundru),FAQ,Quintal
-09f89d73-06f2-4133-9ae9-cb319aba98ae,Long Melon(Kakri),Mandi Wholesale,Long Melon (Kakri),Local,Quintal
-b58eab32-7166-4f9d-b62a-817c8b40e9be,Lotus,Mandi Wholesale,Other,FAQ,Quintal
-2687426d-4c4d-42a2-8385-1774369a3d32,Mahedi,Mandi Wholesale,Mahedi,Grade Range-1,Quintal
-a5299c75-c96f-4d21-a981-2372e3a885ed,Mahua,Mandi Wholesale,Mahua,Non-FAQ,Quintal
-f5e69f11-90a2-4e56-bbcf-218de46f6d01,Maida Atta,Mandi Wholesale,Maida Atta,FAQ,Quintal
+b316123e-22f8-44c8-8b13-daa988a5a9aa,Little gourd(Kundru),Mandi Wholesale,Little gourd (Kundru),FAQ,Quintal
+cb82e981-83d8-4cee-8742-10ba061a2e0c,Long Melon(Kakri),Mandi Wholesale,Long Melon (Kakri),Local,Quintal
+f0dd715a-08ff-4850-8e54-a731af1e08af,Lotus,Mandi Wholesale,Other,FAQ,Quintal
+ef2090be-2390-4afc-a506-521c644e725a,Mahedi,Mandi Wholesale,Mahedi,Grade Range-1,Quintal
+868ba0a9-f1c2-459e-b121-2ec126207ca5,Mahua,Mandi Wholesale,Mahua,Non-FAQ,Quintal
+6bbcb9ce-ea97-4072-a70c-f4f1bad88f8b,Maida Atta,Mandi Wholesale,Maida Atta,FAQ,Quintal
 761abd55-0a61-4f80-a3c9-56f0e7d77605,Maize,Field Crop,All,Standard,Tonnes
-ac22783b-e4d7-4fe5-ba9b-7a2fe29e7784,Makhana(Foxnut),Mandi Wholesale,Other,FAQ,Quintal
+416cab45-8343-4a49-aba8-e027429858bb,Makhana(Foxnut),Mandi Wholesale,Other,FAQ,Quintal
 35af2d12-cca5-4534-a2b7-a8a99d91a542,Mango,Field Crop,All,Standard,Tonnes
-c55f9162-7f1f-4283-b0a2-cebf2d002bc5,Mango(Raw-Ripe),Mandi Wholesale,Mango - Raw-Ripe,FAQ,Quintal
-d97b5f36-a7ec-4c9f-ab79-19551a963fc2,Marget,Mandi Wholesale,Marget,FAQ,Quintal
-eb0256c7-271c-48b0-ac71-05eb8dc3ef9a,Marigold(Calcutta),Mandi Wholesale,Marigold(Calcutta),Local,Quintal
-130f1ea5-d7ac-4141-bd09-349ac3c0315f,Marigold(loose),Mandi Wholesale,Marigold(Loose),FAQ,Quintal
+e21e155c-2d2d-4860-9e31-a58324b1b50b,Mango(Raw-Ripe),Mandi Wholesale,Mango - Raw-Ripe,FAQ,Quintal
+d98f7e86-8480-49de-b899-62cebd5043c3,Marget,Mandi Wholesale,Marget,FAQ,Quintal
+07817f6c-960b-4a62-9826-6ff99cf71c03,Marigold(Calcutta),Mandi Wholesale,Marigold(Calcutta),Local,Quintal
+39d029a9-b983-4139-9e0d-8d1854452236,Marigold(loose),Mandi Wholesale,Marigold(Loose),FAQ,Quintal
 8b374a83-e37c-46ab-ba4c-cdec95538f33,Masoor,Field Crop,All,Standard,Tonnes
-90ca1544-9a1a-4ef8-8416-7b64b3e43e18,Masur Dal,Mandi Wholesale,Masur Dal,FAQ,Quintal
-ee7531c5-e890-4399-963f-9e60eeaec6d1,Mataki,Mandi Wholesale,Mataki (W),Local,Quintal
-fc3395f5-d5a8-4adc-a90a-d8ebbab08330,Mentha Oil,Mandi Wholesale,Other,FAQ,Quintal
+a7af8da5-2830-43be-ae44-c380cb602ebd,Masur Dal,Mandi Wholesale,Masur Dal,FAQ,Quintal
+9af3eea5-3963-4feb-9f4c-a79cbd4fe1ec,Mataki,Mandi Wholesale,Mataki (W),Local,Quintal
+56569a44-dbdd-47dd-8ab9-9d9d634db311,Mentha Oil,Mandi Wholesale,Other,FAQ,Quintal
 9b3a1eb9-c22e-4a75-b07a-c281d3958929,Mesta,Field Crop,All,Standard,Tonnes
-f9f6b190-7160-4fe7-99a6-9aff50d87180,Methi Seeds,Mandi Wholesale,Methiseeds,FAQ,Quintal
-51e16d41-5fa9-43ff-a3a8-91aaf772f646,Methi(Leaves),Mandi Wholesale,Fenugreek-Organic,Local,Quintal
-e0304466-8235-46c2-a921-547569e3fc61,Millets,Mandi Wholesale,Millets,FAQ,Quintal
-de8373f1-a159-443b-b890-eac0be056926,Mint(Pudina),Mandi Wholesale,Mint(Pudina),FAQ,Quintal
-873eabf8-6e66-4092-9fdf-59e3b2721d61,Moath Dal,Mandi Wholesale,Moath (W),FAQ,Quintal
+d274518b-2e9e-44ae-bd35-b1c9d80c1443,Methi Seeds,Mandi Wholesale,Methiseeds,FAQ,Quintal
+96afac23-4a5b-4ea1-abc0-bbddeb288d94,Methi(Leaves),Mandi Wholesale,Fenugreek-Organic,Local,Quintal
+59eee143-e8b5-4de6-8c27-46aab4b789f9,Millets,Mandi Wholesale,Millets,FAQ,Quintal
+66c64af4-1a77-44fc-835c-fd83f48d5618,Mint(Pudina),Mandi Wholesale,Mint(Pudina),FAQ,Quintal
+576da784-ca6b-451b-8b0b-0a7a33c47fcf,Moath Dal,Mandi Wholesale,Moath (W),FAQ,Quintal
 77378176-8514-4e81-822d-9d4154c04466,Moong(Green Gram),Field Crop,All,Standard,Tonnes
 bb2b77b2-ce63-4ac8-b650-a862f11a5622,Moth,Field Crop,All,Standard,Tonnes
-1986a217-dabf-4c66-9f9a-e2539ee6e5c5,Mousambi(Sweet Lime),Mandi Wholesale,Mosambi-Organic,Grade A,Quintal
-2699735f-ca19-4c73-8bfa-449cfd393695,Mushroom,Mandi Wholesale,Mushroom,FAQ,Quintal
-bf577a5d-451b-4d9b-84ea-35573299e282,Mustard,Mandi Wholesale,Big 100 Kg,FAQ,Quintal
-22b661a5-da26-4030-addb-9a0e035c73dc,Mustard Oil,Mandi Wholesale,Mustard Oil,FAQ,Quintal
+92b4cc81-ab32-4942-982f-55e2b1cf9afc,Mousambi(Sweet Lime),Mandi Wholesale,Mosambi-Organic,Grade A,Quintal
+c2087f68-554b-4a74-bfe8-60d277373591,Mushroom,Mandi Wholesale,Mushroom,FAQ,Quintal
+dac0f4f3-fcb6-47dd-907a-ef989c78dc90,Mustard,Mandi Wholesale,Big 100 Kg,FAQ,Quintal
+cb24e5e4-6f10-4181-b592-0989f849d3cd,Mustard Oil,Mandi Wholesale,Mustard Oil,FAQ,Quintal
 a39d3549-7349-43c0-aa52-86c73ece1979,Niger seed,Field Crop,All,Standard,Tonnes
 daa9b21b-b385-48e5-bdac-8e6b13c2f4cb,Oilseeds total,Field Crop,All,Standard,Tonnes
-f1288315-e182-420d-a8c7-54969ac6a31c,Onion,Mandi Wholesale,1st Sort,FAQ,Quintal
-449c8083-b1ff-47ef-8339-2b20bcc45c01,Onion Green,Mandi Wholesale,Onion Green,FAQ,Quintal
+c0aa5658-6add-49ad-8093-8aefda054eef,Onion,Mandi Wholesale,1st Sort,FAQ,Quintal
+abd00a47-b3ac-41e8-9b9c-3022afddfa34,Onion Green,Mandi Wholesale,Onion Green,FAQ,Quintal
 992b2acb-2200-4b09-91cc-b1edb8d3773b,Orange,Field Crop,All,Standard,Tonnes
-48d4e2fb-a48e-49d9-b197-d74bfde3afc8,Orchid,Mandi Wholesale,Other,FAQ,Quintal
+4008c99e-3c8b-4f91-890a-b137771fd047,Orchid,Mandi Wholesale,Other,FAQ,Quintal
 fdc9d0fa-c7ab-4067-be3a-6650e6e15aaa,Other Cereals & Millets,Field Crop,All,Standard,Tonnes
 8db969f3-eecf-438e-be6c-eef975c1c323,Other Citrus Fruit,Field Crop,All,Standard,Tonnes
 eb99490c-9ac8-4530-88d2-101befa1c0fc,Other Dry Fruit,Field Crop,All,Standard,Tonnes
 64384e5b-9f8a-427a-9481-5830aacd7a0b,Other Fresh Fruits,Field Crop,All,Standard,Tonnes
 4eadfe0b-d1b9-41e1-ab82-b203025c567b,Other Kharif pulses,Field Crop,All,Standard,Tonnes
-04e2a78b-7ee3-41dc-9098-fce89f88a620,Other Pulses,Mandi Wholesale,Other,FAQ,Quintal
+04c3ffec-8614-4ed6-898a-80ef44a29715,Other Pulses,Mandi Wholesale,Other,FAQ,Quintal
 8e5a696c-5df2-4287-b2ef-9dbc4d04cb9c,Other Rabi pulses,Field Crop,All,Standard,Tonnes
 f534d656-4315-4f01-9984-d9ccee389046,Other Vegetables,Field Crop,All,Standard,Tonnes
-7c35c285-3452-4ec8-b1ef-0d6ff04ee51a,Other green and fresh vegetables,Mandi Wholesale,Other,Grade A,Quintal
-de776d2f-b251-468f-9752-1c68db89b1db,Ox,Mandi Wholesale,Ox,Local,Quintal
+4fc5a92d-cf0b-499e-83cb-8d5e3c0d4ecb,Other green and fresh vegetables,Mandi Wholesale,Other,Grade A,Quintal
+24b00ec9-24df-4263-97f6-3b0277830b01,Ox,Mandi Wholesale,Ox,Local,Quintal
 9491e24b-fe1e-4145-9be4-cce33ecac63b,Paddy,Field Crop,All,Standard,Tonnes
-63a228d7-11b4-4b92-8b4d-e740c2981ed0,Paddy(Basmati),Mandi Wholesale,1121,FAQ,Quintal
-a0e6a18d-38dd-44fe-bb79-36fdfe543f48,Paddy(Common),Mandi Wholesale,1001,FAQ,Quintal
-98686834-d78e-4923-a28a-e7d3b8877de2,Paddy(Fine/Superfine/Grade A),Mandi Wholesale,1001,FAQ,Quintal
+4a9f68c9-1a8d-4c0d-82d5-2a4f8acc69b8,Paddy(Basmati),Mandi Wholesale,1121,FAQ,Quintal
+995f81e0-3e2a-481e-8811-5e4d408702c0,Paddy(Common),Mandi Wholesale,1001,FAQ,Quintal
+1db6428d-55bb-4f1c-b641-a5a0aae66679,Paddy(Fine/Superfine/Grade A),Mandi Wholesale,1001,FAQ,Quintal
 fecc0720-c892-4a7d-8086-cb12e7afd250,Papaya,Field Crop,All,Standard,Tonnes
-02adb863-aea6-477e-95ab-f4b4d1c41465,Papaya(Raw),Mandi Wholesale,Other,FAQ,Quintal
-ccc6b2b1-f101-4cdf-bed9-2392e8938a9e,Patti Calcutta,Mandi Wholesale,Patti Calcutta,FAQ,Quintal
-c767ea7b-ee9d-4b3c-bb19-8dad9eeb701a,Pea Pod/Pea Cod/हरी मटर,Mandi Wholesale,Other,FAQ,Quintal
+01943f34-06c3-41ee-ad6d-6ec9d4998474,Papaya(Raw),Mandi Wholesale,Other,FAQ,Quintal
+39581aff-104e-4edb-b9b3-fa643a136061,Patti Calcutta,Mandi Wholesale,Patti Calcutta,FAQ,Quintal
+bec153b3-6fab-4ee5-a5db-96ce6a920afd,Pea Pod/Pea Cod/हरी मटर,Mandi Wholesale,Other,FAQ,Quintal
 163f1a89-8b21-4095-bcfc-d4ee42ab8139,Peach,Field Crop,All,Standard,Tonnes
 a458a2ee-b610-4efe-9a44-24cc3d027bde,Pear,Field Crop,All,Standard,Tonnes
-09875cbc-c604-40af-89f1-666311a358d7,Pear(Marasebu),Mandi Wholesale,Other,Local,Quintal
+1e12aae6-4cec-44b5-b60f-0f9710789dfb,Pear(Marasebu),Mandi Wholesale,Other,Local,Quintal
 5a4bfa56-a5fe-480e-80e3-afcd9b16e0c6,Peas & beans (Pulses),Field Crop,All,Standard,Tonnes
 673c39cb-2fbf-451d-89f2-d4d14485d0bb,Peas (vegetable),Field Crop,All,Standard,Tonnes
-5d15a876-7729-49e1-9b1a-10cc89ac5380,Peas Wet,Mandi Wholesale,Other,FAQ,Quintal
-f1acbc00-dba8-4bf9-9c77-9740bc6268d0,Peas(Dry),Mandi Wholesale,Other,FAQ,Quintal
-65f63276-95c9-4a11-8fea-989f98caf835,Pegeon Pea(Arhar Fali),Mandi Wholesale,Other,FAQ,Quintal
-0c1abcdf-e3ff-420d-bc97-f723bc734c1a,Pepper garbled,Mandi Wholesale,Other,FAQ,Quintal
+29235e34-5d73-4d88-9672-5cb48d6ada3f,Peas Wet,Mandi Wholesale,Other,FAQ,Quintal
+e893352e-557e-44aa-8086-8afaa1aa5b49,Peas(Dry),Mandi Wholesale,Other,FAQ,Quintal
+8987172c-409f-40aa-bb83-8f6fd02fa4fa,Pegeon Pea(Arhar Fali),Mandi Wholesale,Other,FAQ,Quintal
+fa90c393-ab65-49bc-8ff7-fdda2561e889,Pepper garbled,Mandi Wholesale,Other,FAQ,Quintal
 d702d4fe-4288-441f-89d2-f47e32e32fae,Perilla,Field Crop,All,Standard,Tonnes
-d4ee0bd3-d5f0-4d9d-8664-e147ece9475a,Persimon(Japani Fal),Mandi Wholesale,Other,Grade B,Quintal
+725e200d-16f5-40b5-9c5a-66c99290fda4,Persimon(Japani Fal),Mandi Wholesale,Other,Grade B,Quintal
 d05d85c6-aee8-413a-9f31-83d1a8a032f6,Pineapple,Field Crop,All,Standard,Tonnes
-e3aedf2d-7695-436e-a04d-90e02cec2dbb,Plum,Mandi Wholesale,Other,Medium,Quintal
+1ab13d67-c882-4b38-a4b3-ea110ad4d874,Plum,Mandi Wholesale,Other,Medium,Quintal
 e4cc08e3-2e74-47b6-b7ad-6f449b450713,Plums,Field Crop,All,Standard,Tonnes
-a12f54db-c7a4-45f1-b928-6630a7fe128a,Pointed gourd(Parval),Mandi Wholesale,Organic,Grade A,Quintal
+0f2e5e4b-f7e5-4eff-a05d-e44aee7ca63c,Pointed gourd(Parval),Mandi Wholesale,Organic,Grade A,Quintal
 9c2927bb-0169-4a9f-8800-7d695df3cb2b,Pome Fruit,Field Crop,All,Standard,Tonnes
 c2b8231e-a825-4dbb-9812-4b8f7138244e,Pome Granet,Field Crop,All,Standard,Tonnes
-fe4df608-cee6-430a-ab2d-a716bd496e4a,Pomegranate,Mandi Wholesale,Other,Grade A,Quintal
+15de65d0-fa65-4425-9702-829143996cc4,Pomegranate,Mandi Wholesale,Other,Grade A,Quintal
 18ab0567-4ed3-4631-bfb6-66b5e33d5257,Potato,Field Crop,All,Standard,Tonnes
-84728353-3728-4a8d-b187-45e9952c3128,Prawn,Mandi Wholesale,Prawn-White Prawn,FAQ,Quintal
+a9ea0785-5f1a-4cd6-9a09-654b6cbe5269,Prawn,Mandi Wholesale,Prawn-White Prawn,FAQ,Quintal
 bf6bd426-c5ff-4725-9f19-7604db575916,Pulses total,Field Crop,All,Standard,Tonnes
 9e4b075e-771e-42c1-b762-0274c8e1a84e,Pump Kin,Field Crop,All,Standard,Tonnes
-6e260f03-5355-40fa-864b-f0a34e4440a2,Pumpkin,Mandi Wholesale,Other,FAQ,Quintal
-46195b32-19cb-42e6-839c-3e809ba19381,Quinoa,Mandi Wholesale,Quinoa,FAQ,Quintal
-bcac7df6-55e0-431b-ab99-a030dfcdcce8,Rab/Liquid Jaggery/Molasses,Mandi Wholesale,Other,FAQ,Quintal
-42d3eda1-3f3c-438c-9a78-3d182a4e0568,Raddish,Mandi Wholesale,Other,FAQ,Quintal
+f6a7cae1-3847-4048-85af-9bf5dc59308f,Pumpkin,Mandi Wholesale,Other,FAQ,Quintal
+8d2011db-9d93-4420-a725-f0036b34c32e,Quinoa,Mandi Wholesale,Quinoa,FAQ,Quintal
+d6e96e02-a7b2-46b3-a294-3652c564eb2b,Rab/Liquid Jaggery/Molasses,Mandi Wholesale,Other,FAQ,Quintal
+82a11d7e-97cf-4989-b5c3-3fcffb1b31c4,Raddish,Mandi Wholesale,Other,FAQ,Quintal
 79fe8e2c-64d4-47c9-8754-13ec7bace7dc,Ragi,Field Crop,All,Standard,Tonnes
-ea398a68-6734-480c-aa2c-d1d4be7bafd0,Ragi(Finger Millet),Mandi Wholesale,Feeds (Poultry Quality),FAQ,Quintal
-26217876-6d8f-425b-a1af-611fc292e7cc,Raibel,Mandi Wholesale,Raibel,FAQ,Quintal
-98c575e9-9822-4436-951c-8df0ab7f59fb,Rajgir,Mandi Wholesale,Other,FAQ,Quintal
+beb79a80-d110-4acf-983c-89721fb1e958,Ragi(Finger Millet),Mandi Wholesale,Feeds (Poultry Quality),FAQ,Quintal
+36b983ae-fd42-4c62-bc24-acc5ba024222,Raibel,Mandi Wholesale,Raibel,FAQ,Quintal
+d639312c-5691-42f3-a96c-eabacb7c0a2a,Rajgir,Mandi Wholesale,Other,FAQ,Quintal
 246436c9-ecf0-476f-87e1-972c0ea4f3b9,Rajmash Kholar,Field Crop,All,Standard,Tonnes
 5aab340d-afce-4fa1-8e42-f3b69672823d,Rapeseed &Mustard,Field Crop,All,Standard,Tonnes
-ddaabe8d-19c9-4015-a578-11554207cddb,Rat Tail Radish(Mogari),Mandi Wholesale,Other,FAQ,Quintal
-6b3b0314-fa3f-458e-b99c-94c7ea184cd0,Rayee,Mandi Wholesale,Raee,FAQ,Quintal
-c9e69f2e-0ed1-4529-9f7c-f23397554388,Red gram split/Arhar dal/Tur dal,Mandi Wholesale,Arhar Dal(Tur),FAQ,Quintal
-2596ffb2-93de-4150-8c97-4657080fc50e,Red gram/Arhar/Tur(whole),Mandi Wholesale,(Whole),Grade Range-1,Quintal
+41ab3f56-04f6-4dd7-8626-8fbc35045d5f,Rat Tail Radish(Mogari),Mandi Wholesale,Other,FAQ,Quintal
+03a3d1d1-2601-4220-87c8-14a3959e44e9,Rayee,Mandi Wholesale,Raee,FAQ,Quintal
+45346c65-6c5b-4752-806c-d39be204a5d8,Red gram split/Arhar dal/Tur dal,Mandi Wholesale,Arhar Dal(Tur),FAQ,Quintal
+8839f6a9-47c7-43c5-a0ba-52192a6c3d10,Red gram/Arhar/Tur(whole),Mandi Wholesale,(Whole),Grade Range-1,Quintal
 5911f521-3696-4103-aa3f-4a777ef8b151,Redish,Field Crop,All,Standard,Tonnes
 6480ff1b-b5e9-4fdd-9ce2-8889a8e8290b,Ribed Guard,Field Crop,All,Standard,Tonnes
-16f5bebb-7366-4858-9430-841235d04079,Rice,Mandi Wholesale,1009 Kar,Local,Quintal
-fc93ed48-324d-4dba-abab-e4a048b47ebe,Rice(Fine/Superfine/Grade A),Mandi Wholesale,Common,FAQ,Quintal
+ad67b3af-a3c5-4a6b-87b2-ea1fdcedebbe,Rice,Mandi Wholesale,1009 Kar,Local,Quintal
+4c54fc96-66cf-4d82-96c3-b1312a0743d3,Rice(Fine/Superfine/Grade A),Mandi Wholesale,Common,FAQ,Quintal
 6202ee5d-c298-46aa-a27d-006d9693008d,Ricebean (nagadal),Field Crop,All,Standard,Tonnes
-f48f4470-a8d7-4adf-a775-cc79ac72b0f3,Ridge Gourd(Permal/Hybrid Gourd),Mandi Wholesale,Ridge Gourd(Permal/Hybrid Gourd),Grade B,Quintal
-f24fc6d1-12b5-44a0-8d59-6c519dfefd59,Ridgeguard(Tori),Mandi Wholesale,Other,FAQ,Quintal
-5b8c7967-19d8-4cd0-9c2b-b95e8e12a9f7,Rose(Local),Mandi Wholesale,Other,FAQ,Quintal
-4c912a02-dc51-408c-b545-d091b42cb882,Rose(Loose)),Mandi Wholesale,Other,Local,Quintal
-7d6d91c0-e894-41d2-9450-ac144fd82511,Round gourd,Mandi Wholesale,Other,Grade A,Quintal
+0f1cbc05-3c10-41cc-aef8-e39713b6ca4f,Ridge Gourd(Permal/Hybrid Gourd),Mandi Wholesale,Ridge Gourd(Permal/Hybrid Gourd),Grade B,Quintal
+f3b37a5b-fc87-4c3b-8ff2-0abc48a266e1,Ridgeguard(Tori),Mandi Wholesale,Other,FAQ,Quintal
+872303de-0986-4e94-8121-406a04a872e9,Rose(Local),Mandi Wholesale,Other,FAQ,Quintal
+2dce4c5d-686c-45bf-9100-1deacdb3371c,Rose(Loose)),Mandi Wholesale,Other,Local,Quintal
+aa18fa81-670a-4850-a92f-fd3870b23d50,Round gourd,Mandi Wholesale,Other,Grade A,Quintal
 8a06f57c-bce8-41b7-a961-5b27b8f945ac,Rubber,Field Crop,All,Standard,Tonnes
-94538ce4-164f-48d5-bd4e-ce49b187cb10,Sabu Dan,Mandi Wholesale,Other,Local,Quintal
+e8d260a6-5f87-4cbe-a06c-42d83d964d01,Sabu Dan,Mandi Wholesale,Other,Local,Quintal
 744ac9ae-2efa-4018-be0b-940fddbe1a1e,Safflower,Field Crop,All,Standard,Tonnes
-ef802f1b-2a58-40db-a4b2-49554e92e5a0,Sajje,Mandi Wholesale,Sajje,Medium,Quintal
+8f7a107c-f8c7-46be-a9f7-12f368aaae8e,Sajje,Mandi Wholesale,Sajje,Medium,Quintal
 0da51947-9078-4a8d-8b6e-1801b9157737,Samai,Field Crop,All,Standard,Tonnes
-2fc44ae0-0b75-4ffc-a445-6bebd178ef13,Same/Savi,Mandi Wholesale,Saanva/Sama,FAQ,Quintal
+9a455e7f-ef90-40c6-b432-b8562159052e,Same/Savi,Mandi Wholesale,Saanva/Sama,FAQ,Quintal
 c09b70d8-6027-440f-b5af-8ed8a292e888,Sannhamp,Field Crop,All,Standard,Tonnes
 48e57363-1ffe-40b4-8607-de824eb714d3,Sapota,Field Crop,All,Standard,Tonnes
-661df552-4f23-4aed-8f81-0756f3b7cce1,Season Leaves,Mandi Wholesale,Other,FAQ,Quintal
-b423f2f5-f461-4765-877a-665388e3fc64,Seemebadnekai,Mandi Wholesale,Other,FAQ,Quintal
-4fc96ab3-908f-4e07-b924-44f76601df21,Seetapal,Mandi Wholesale,Other,Grade A,Quintal
-3a68f05c-36c6-4fe5-a526-77666ca4c279,Sem,Mandi Wholesale,Sem,Grade A,Quintal
+edf46d5c-7447-4a34-a1e4-2c020bfe0d85,Season Leaves,Mandi Wholesale,Other,FAQ,Quintal
+e395e9a9-36e0-4da1-a540-79fc69196952,Seemebadnekai,Mandi Wholesale,Other,FAQ,Quintal
+a31fe898-61a3-4155-8095-7e0187494d13,Seetapal,Mandi Wholesale,Other,Grade A,Quintal
+eb2a3019-ce57-4d55-afae-2a8756b4c60d,Sem,Mandi Wholesale,Sem,Grade A,Quintal
 014b983a-0eb0-4c1f-80fa-6310a74af72a,Sesamum,Field Crop,All,Standard,Tonnes
-6c4751fa-015a-49e2-b6e0-30b5bb26a5e8,"Sesamum(Sesame,Gingelly,Til)",Mandi Wholesale,Black,FAQ,Quintal
-5eb61ee5-e62d-47d4-bd2c-30336444d567,She Buffalo,Mandi Wholesale,She Baffelo,Local,Quintal
-71c8312b-f71b-4c77-8fa8-f986eea92145,Sheep,Mandi Wholesale,Sheep Medium,Grade Range-1,Quintal
+47cc3497-5619-49f2-a826-ce2c8c8199e6,"Sesamum(Sesame,Gingelly,Til)",Mandi Wholesale,Black,FAQ,Quintal
+5de22ff8-b5c6-409a-89b6-43d30a264a8a,She Buffalo,Mandi Wholesale,She Baffelo,Local,Quintal
+3b1fc8d1-213a-4ad9-aad2-f8622a96849d,Sheep,Mandi Wholesale,Sheep Medium,Grade Range-1,Quintal
 412b2de0-1aec-426a-b4b3-aa6feda8cd10,Small millets,Field Crop,All,Standard,Tonnes
 c28a5920-31fc-4941-8ee2-55e7ed1b7490,Snak Guard,Field Crop,All,Standard,Tonnes
-da2eed15-aeec-437b-9fbd-702e24ca7b6e,Snakeguard,Mandi Wholesale,Other,FAQ,Quintal
-3e85ffca-3f9b-4192-8078-0f535e31e898,Soanf,Mandi Wholesale,Other,FAQ,Quintal
+6eb44781-4b8d-4a9d-aa6e-e502852b2020,Snakeguard,Mandi Wholesale,Other,FAQ,Quintal
+eb2e47c4-bc24-4ae5-a5b6-5a4a21ef3161,Soanf,Mandi Wholesale,Other,FAQ,Quintal
 fac50e26-bbe5-4eda-8373-891461c7fc96,Soyabean,Field Crop,All,Standard,Tonnes
-39b4a461-6682-4f83-96a6-5aad3ad49120,Spinach,Mandi Wholesale,Other,FAQ,Quintal
-89ff94e2-a6b2-486b-b196-d97dc8cc85e3,Spiny Gourd / Kartali(Kantola),Mandi Wholesale,Kartali (Kantola),FAQ,Quintal
-051c202c-50b9-4694-9aef-a36eef4df4ed,Sponge gourd,Mandi Wholesale,Other,FAQ,Quintal
-c5121c84-41cb-42ac-ac38-696cf037cfbd,Squash(Chappal Kadoo),Mandi Wholesale,Other,FAQ,Quintal
-61244127-d852-497a-84aa-0725e6d3a263,Strawberry,Mandi Wholesale,Strawberry,Grade B,Quintal
-d6f2eb9a-86e6-42c4-a6f8-e87d3034d1eb,Sugar,Mandi Wholesale,Chini,Grade Range-2,Quintal
+5b63a5eb-9f63-4370-ba93-207518f7b24b,Spinach,Mandi Wholesale,Other,FAQ,Quintal
+7d7088d5-261d-4a6d-befa-d6f364291753,Spiny Gourd / Kartali(Kantola),Mandi Wholesale,Kartali (Kantola),FAQ,Quintal
+7aa0f610-d710-4bad-8c56-d7e7f03ddede,Sponge gourd,Mandi Wholesale,Other,FAQ,Quintal
+2149b82c-7a24-4393-8a00-ac52318dca33,Squash(Chappal Kadoo),Mandi Wholesale,Other,FAQ,Quintal
+5b8dca2e-ea18-4589-9929-914e30e60f8f,Strawberry,Mandi Wholesale,Strawberry,Grade B,Quintal
+120a9800-026e-491b-8e24-c585bc18a00a,Sugar,Mandi Wholesale,Chini,Grade Range-2,Quintal
 7a887b44-0749-4f2b-88d4-d13842bd9034,Sugarcane,Field Crop,All,Standard,Tonnes
 a8543ea7-5ba2-4673-bde8-705c30004097,Sunflower,Field Crop,All,Standard,Tonnes
-024fc402-780f-4269-b255-eb1cef9b56a5,Sunflower/Sunflower Seed,Mandi Wholesale,Hybrid,FAQ,Quintal
-04ea278c-b35e-4d72-8ecc-8eebbad7d31e,Surat Beans(Papadi),Mandi Wholesale,Other,FAQ,Quintal
-4947c78b-07fe-406b-9ef2-c02801c566b3,Suva(Dill Seed),Mandi Wholesale,Other,Local,Quintal
-b2f16ef8-c973-4702-8974-0b96e8e76cc3,Sweet Corn,Mandi Wholesale,Sweet Corn,Local,Quintal
-e44c5be7-ffba-41bf-9dcc-567ed24a15e9,Sweet Potato,Mandi Wholesale,Hosur Green,FAQ,Quintal
-dc9035a1-6bd3-490c-a07f-c9ccc838ccff,Sweet Pumpkin,Mandi Wholesale,Other,FAQ,Quintal
-b00558ef-4b64-4303-aeb2-bfaba0ae6ceb,Sweet Saag,Mandi Wholesale,Sweet Saag,Grade A,Quintal
-980544a3-c620-4461-a555-18ba9b2d5aaa,Tamarind Fruit,Mandi Wholesale,Flower A/c,FAQ,Quintal
+3538187d-83e7-466b-a676-14bb214ff70c,Sunflower/Sunflower Seed,Mandi Wholesale,Hybrid,FAQ,Quintal
+7d299f6f-1118-480b-8f8b-37dc8e04f372,Surat Beans(Papadi),Mandi Wholesale,Other,FAQ,Quintal
+10ea5518-f674-44ee-9dfc-de9bf4e54130,Suva(Dill Seed),Mandi Wholesale,Other,Local,Quintal
+44a73c70-34b2-4ab1-b185-e423a06220fc,Sweet Corn,Mandi Wholesale,Sweet Corn,Local,Quintal
+8aa93d23-7fd6-48c3-a10a-138dedd73a59,Sweet Potato,Mandi Wholesale,Hosur Green,FAQ,Quintal
+04dbe779-8bc7-4f6f-8aa9-3a9d6758e332,Sweet Pumpkin,Mandi Wholesale,Other,FAQ,Quintal
+5deea860-6282-41e7-8781-adb15ebb2cce,Sweet Saag,Mandi Wholesale,Sweet Saag,Grade A,Quintal
+e234ee48-a589-47d6-8ccd-93e31dd7612a,Tamarind Fruit,Mandi Wholesale,Flower A/c,FAQ,Quintal
+6ebc6465-ccb4-440e-b6dc-d730311e6f8d,Tamarind Seed,Mandi Wholesale,Tamarind Seed,Local,Quintal
 c89c5e98-f603-4785-b9b6-88ee93335508,Tapioca,Field Crop,All,Standard,Tonnes
-bd25b504-f062-4528-bcc7-4e944d952acc,Taramira,Mandi Wholesale,Other,FAQ,Quintal
-2281bba1-4872-46aa-988d-b978139cf0b8,Taro (Arvi) Leaves,Mandi Wholesale,Taro (Arvi) Leaves,Grade A,Quintal
-43d76541-873e-4500-abb4-c7a136b6fd11,Taro (Arvi) Stem,Mandi Wholesale,Taro (Arvi) Stem,Grade A,Quintal
+0f1c929b-966b-433c-bcc3-915b2540e89b,Taramira,Mandi Wholesale,Other,FAQ,Quintal
+0da146db-a650-4ea8-b850-3643100e7cb3,Taro (Arvi) Leaves,Mandi Wholesale,Taro (Arvi) Leaves,Grade A,Quintal
+71280695-ee97-4edf-be04-47b2a389e52d,Taro (Arvi) Stem,Mandi Wholesale,Taro (Arvi) Stem,Grade A,Quintal
 937f9289-bb4e-4dda-a981-d3297d2ee139,Tea,Field Crop,All,Standard,Tonnes
-ce554522-2382-4012-a049-8e29a4e14966,Tender Coconut,Mandi Wholesale,Other,Grade A,Quintal
-365cef20-48c1-465e-86c9-6711b75ada23,Thogrikai,Mandi Wholesale,Thogarikai,Local,Quintal
-e64b1f38-2a23-4080-9a51-dc0a7fd1e7d8,Thondekai,Mandi Wholesale,Thondekai,FAQ,Quintal
-c9ae160f-546f-4e1a-be78-6f63a6e933a3,Tinda,Mandi Wholesale,Other,FAQ,Quintal
+5d3f94c7-0a12-4cb7-a06e-021eb37b63ca,Tender Coconut,Mandi Wholesale,Other,Grade A,Quintal
+b5d8fa55-07c2-4743-aa6b-510a837b0809,Thogrikai,Mandi Wholesale,Thogarikai,Local,Quintal
+f5a4d5ab-04bb-477f-9386-283872b1d8e2,Thondekai,Mandi Wholesale,Thondekai,FAQ,Quintal
+82736701-62a9-4c8a-b1d0-82ca0c78127a,Tinda,Mandi Wholesale,Other,FAQ,Quintal
 c8f7cbaa-74a3-41fc-8d79-d9d973081b9a,Tobacco,Field Crop,All,Standard,Tonnes
-3e17133e-4dba-4c94-a6ab-a12b17e02f7c,Tomato,Mandi Wholesale,017,FAQ,Quintal
+bc5851eb-5402-4595-979b-496bab5a5925,Tomato,Mandi Wholesale,017,FAQ,Quintal
 f63e3131-6fe7-4c32-9911-6b2ca726a5e1,Total foodgrain,Field Crop,All,Standard,Tonnes
-b7c33176-7418-4398-960c-295497fba436,Tube Flower,Mandi Wholesale,Tube Flower,Local,Quintal
-8ad51f90-86e8-4e04-8cc7-2148a01ef102,Tube Rose(Double),Mandi Wholesale,Other,FAQ,Quintal
-a071b4f3-0ede-4a0b-a086-ef9cb46a80eb,Tube Rose(Loose),Mandi Wholesale,Tube Rose (Loose),FAQ,Quintal
-f7b5bdf7-3015-49f1-855f-b66dad7e3b1f,Tube Rose(Single),Mandi Wholesale,Tube Rose (Single),FAQ,Quintal
-14e29ced-44e7-4c6c-8de5-9778284ad171,Tulip,Mandi Wholesale,Tulip,FAQ,Quintal
+55ba91ec-28eb-46a9-8903-fd7b593abb2f,Tube Flower,Mandi Wholesale,Tube Flower,Local,Quintal
+df340080-a932-41d5-b5c3-b4d5fa8519ee,Tube Rose(Double),Mandi Wholesale,Other,FAQ,Quintal
+641e6ace-8dfd-4848-82d4-56967342a298,Tube Rose(Loose),Mandi Wholesale,Tube Rose (Loose),FAQ,Quintal
+5c596852-cfe5-4a6f-afc3-225b59d677c5,Tube Rose(Single),Mandi Wholesale,Tube Rose (Single),FAQ,Quintal
+e3af45c0-ecb3-4ace-8638-4f5eb75c483f,Tulip,Mandi Wholesale,Tulip,FAQ,Quintal
 505ea60e-035d-41dc-ae7c-9dc73518937e,Turmeric,Field Crop,All,Standard,Tonnes
-d7d62c41-8340-48df-a705-8b4a0016f904,Turmeric(raw),Mandi Wholesale,Other,FAQ,Quintal
+bed2b2ea-6d88-4560-b83a-aef6acc1048c,Turmeric(raw),Mandi Wholesale,Other,FAQ,Quintal
 83e467ed-05c0-43a7-bc1b-430e218e03dd,Turnip,Field Crop,All,Standard,Tonnes
 fc622b05-3838-4bfb-adc6-f6be0400cb35,Urad,Field Crop,All,Standard,Tonnes
 1831bf0d-2317-4f0c-9d6f-db8e9a57d4fd,Varagu,Field Crop,All,Standard,Tonnes
-8d9ba21d-4707-49cc-8450-dfe7da40fc9a,Walnut,Mandi Wholesale,Other,Grade Range-1,Quintal
+0dcc9dc1-fff5-4ff7-bf13-dff37d74d140,Walnut,Mandi Wholesale,Other,Grade Range-1,Quintal
 ae077c59-8766-4ad5-9e3f-d4cdd1f695c9,Water Melon,Field Crop,All,Standard,Tonnes
-b8b44006-f25a-4cd6-8c64-73d6b38171cc,Wheat,Mandi Wholesale,147 Average,FAQ,Quintal
-8270e008-094d-42fa-8337-3947350f9b2d,Wheat Atta,Mandi Wholesale,Wheat Atta,FAQ,Quintal
-979225d2-5231-4105-bac5-b32aa7f9066b,White Muesli,Mandi Wholesale,Safed Musli-Organic,Grade B,Quintal
-e557f06f-75d6-4e61-8be8-6996ec7f19b1,White Peas,Mandi Wholesale,Gota,FAQ,Quintal
-9df8f482-2ed9-4234-bec7-4947f3cc1a2d,White Pumpkin,Mandi Wholesale,Other,Grade B,Quintal
-47a324bb-abc6-4761-bc22-9927e91f7415,Wild Cucumber,Mandi Wholesale,Wild Cucumber,Grade A,Quintal
-9a5a2037-daf6-4820-904a-395c16f345fc,Wood,Mandi Wholesale,Casuarina,Local,Quintal
+476f5dae-7945-4c27-bc10-181e9786a349,Water chestnut,Mandi Wholesale,Water chestnut,Grade Range-3,Quintal
+df5bcda5-6f82-482c-879d-d25e2dc37f81,Wheat,Mandi Wholesale,147 Average,FAQ,Quintal
+3cd1bed3-2179-4146-8c51-a689f3925cd8,Wheat Atta,Mandi Wholesale,Wheat Atta,FAQ,Quintal
+28803f85-5a9d-4b3a-97a4-4fb64edbcec0,White Muesli,Mandi Wholesale,Safed Musli-Organic,Grade B,Quintal
+81ebfd76-f5ec-484b-97bb-52879b9cfc43,White Peas,Mandi Wholesale,Gota,FAQ,Quintal
+b464128d-d096-4731-8b2a-f87cdb11591c,White Pumpkin,Mandi Wholesale,Other,Grade B,Quintal
+5cbd4118-e2fa-4f11-94d6-6fb77474ac61,Wild Cucumber,Mandi Wholesale,Wild Cucumber,Grade A,Quintal
+68c879c8-e91f-4952-b7d8-5d94652842bb,Wood,Mandi Wholesale,Casuarina,Local,Quintal
 2ddf8ad3-393a-4548-9cbd-29fac6ba0603,Yam,Field Crop,All,Standard,Tonnes
-e10c84eb-0e9c-41d6-a34e-b5b4ed7819e4,Yam(Ratalu),Mandi Wholesale,Other,FAQ,Quintal
-3ce96078-3af2-49b0-8100-09beefece6b2,basil,Mandi Wholesale,Basil seed,Non-FAQ,Quintal
-8c824d15-89d3-4e6d-a884-ec792232247f,buttery,Mandi Wholesale,Buttery,FAQ,Quintal
-ff97d4d1-056e-4ba9-9149-d1fd146c2ee6,dried mango,Mandi Wholesale,Aam khatai,Non-FAQ,Quintal
-ba24ed9d-9394-48bb-993f-131a543702a8,gulli,Mandi Wholesale,Gulli,Non-FAQ,Quintal
-db61f9ac-0432-475a-88e1-0101512175e7,macoy,Mandi Wholesale,Makoy,FAQ,Quintal
-e4f915ac-5661-403f-8f36-12cd2ccff04c,nigella,Mandi Wholesale,Kalonji,FAQ,Quintal
-2ad5eab4-ce35-493f-a631-b30b5f3ec481,nigella seeds,Mandi Wholesale,Kalonji/Nigella,FAQ,Quintal
+1112a347-9951-4dd5-8486-55cb9c21a19b,Yam(Ratalu),Mandi Wholesale,Other,FAQ,Quintal
+df113a6b-9604-4b8d-9d7e-b8fe8210e771,basil,Mandi Wholesale,Basil seed,Non-FAQ,Quintal
+f2c66dc3-cb50-432d-bd20-aab5de3ab632,buttery,Mandi Wholesale,Buttery,FAQ,Quintal
+0b54488f-76a5-4d0f-b625-8b4adc43e730,dried mango,Mandi Wholesale,Aam khatai,Non-FAQ,Quintal
+464aac65-59ed-4804-a12a-96d88a6298d9,gulli,Mandi Wholesale,Gulli,Non-FAQ,Quintal
+1f74ee19-dbde-4e17-9535-4892675b3d1d,macoy,Mandi Wholesale,Makoy,FAQ,Quintal
+ac8ee4d5-f855-4cb4-8ac7-a4c2c7651c21,nigella,Mandi Wholesale,Kalonji,FAQ,Quintal
+ad66f0ee-342a-4b34-a0ff-19c5e10683e4,nigella seeds,Mandi Wholesale,Kalonji/Nigella,FAQ,Quintal
 fcd900d6-9523-480f-8de2-5b7a6d5869c6,other fibres,Field Crop,All,Standard,Tonnes
 dca8cd8c-7f3d-4f77-85bf-4d4f8b6ab4fc,other misc. pulses,Field Crop,All,Standard,Tonnes
 f0059f19-addf-4ffe-8e55-83ca11cf9c49,other oilseeds,Field Crop,All,Standard,Tonnes
-aaeaa487-e9a5-4b1e-ae8e-8585ab70e732,poppy seeds,Mandi Wholesale,Khaskhas,FAQ,Quintal
+d258e01a-f299-422f-8191-4c86e0425e59,poppy seeds,Mandi Wholesale,Khaskhas,FAQ,Quintal
